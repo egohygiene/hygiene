@@ -544,6 +544,23 @@
       "contract": null,
       "contract_status": "required",
       "pinning": "immutable"
+    },
+    {
+      "id": "RELATIONSHIP-031",
+      "producer": "egohygiene/hygiene",
+      "consumers": [
+        "egohygiene/holon",
+        "egohygiene/realm",
+        "egohygiene/pace",
+        "egohygiene/observatory"
+      ],
+      "capability": "proposed portable consumer intent, immutable distribution compatibility and generated overview contracts; native owner engines and consumer authority remain unchanged",
+      "interfaces": [
+        "schema"
+      ],
+      "contract": null,
+      "contract_status": "required",
+      "pinning": "immutable"
     }
   ],
   "forbidden_dependencies": [

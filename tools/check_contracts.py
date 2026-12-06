@@ -24,6 +24,7 @@ COMMAND_TIMEOUT = 60
 REFERENCE_CHECKS = (
     ("documentation-profile", "check_documentation.py", "validate-profile"),
     ("documentation-fixtures", "check_documentation.py", "validate-fixtures"),
+    ("portable-foundation-fixtures", "portable_foundation.py", "validate-fixtures"),
     ("helpful-content-profile", "helpful_content.py", "validate-profile"),
     ("helpful-content-fixtures", "helpful_content.py", "validate-fixtures"),
     ("organization-roadmap", "organization_roadmap.py", "validate"),

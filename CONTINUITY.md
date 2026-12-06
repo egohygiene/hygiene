@@ -7,199 +7,197 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: "2026-12-06T16:42:26Z"
+  updated_at: '2026-12-06T16:56:31Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose:
-    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
-    compatibility pilot, preserving current foundation and canonical source ownership.
+  purpose: Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42
+    without changing native owners or claiming released foundation adoption.
   includes:
-    - Existing exact-hash policy/profile composition is unchanged; native schemas and 11 synthetic expected cases
-      are checked in the complete 31-check contract gate with 400 tests and zero skips.
-    - The real pinned Empathy pilot selects 27 regular documentation sources; native Aether validates 18 architecture
-      documents, IDs, metadata, links, dependencies and META without moving or rewriting the corpus.
-    - Additive index links, an authored inventory and optional regular CLAUDE import preserve existing instructions,
-      foundation 3.0/schema 1.2, generated projections and immutable specialist pins.
-    - Disposable inverse recovery restores original bytes, preserves later README prose and refuses conflicting
-      adapter edits without mutation; repeated foundation resolution is byte-identical.
+  - Three closed proposed schemas separate canonical consumer intent, immutable producer lock and generated
+    references to native owner state.
+  - Exact semantic identity/version/digest, policy and typed override compatibility, repository selections,
+    native evidence subjects, privacy and rollback bindings fail closed.
+  - Synthetic Organization/User fixtures, an actual public Ego source-preview candidate and local private consumer
+    candidates qualify offline validation/export; no adoption is claimed.
   excludes: &id001
-    - Documentation profile 1.0.0-alpha.1 and ADR-0019 remain proposed/observe with approval null; no policy ratification,
-      provider activation, site publication or fleet adoption is inferred.
-    - Native/local source qualification is separate from hosted checks and live deployment. Empathy whole-repository
-      holistic/security debt and 79/110/118 obligations remain; no workflow dispatch or enforcement weakening
-      occurs.
-    - The advisory reference still consumes declared observations and does not authenticate public sources or
-      upgrade its output to native conformance. Actual file/native checks are recorded independently.
-    - Hygiene 42 portable consumer profiles are separate from this finite documentation inventory. Existing broader
-      adoption and future nested-path migrations remain bounded follow-ups.
+  - The three new contracts and ADR0025 remain proposed. Human ratification, complete released distribution,
+    owner adapters and actual consumer adoption remain separate.
+  - Reference validation checks declarations only; it does not verify actual native report semantics, authenticate
+    approval, fetch producer artifacts or authorize publication.
+  - Real private candidates use frozen local inventory evidence, remain planned and gated, and were not committed
+    or adopted. Private catalogs/configuration and machine paths are omitted.
+  - Historical source-admission and hosted enforcement gates remain separate under47 and the publisher runbook.
+    No release, deployment, credentials or fleet settings changed.
   precedence:
-    - user-and-runtime-instructions
-    - scoped-repository-instructions
-    - live-repository-and-work-tracker-state
-    - canonical-repository-sources
-    - continuity-checkpoint
+  - user-and-runtime-instructions
+  - scoped-repository-instructions
+  - live-repository-and-work-tracker-state
+  - canonical-repository-sources
+  - continuity-checkpoint
   canonical_sources:
-    - AGENTS.md
-    - ROADMAP.md
-    - https://github.com/egohygiene/hygiene/issues/64
-    - catalog/repository-documentation-profile.json
-    - docs/ecosystem/REPOSITORY_DOCUMENTATION.md
-    - docs/migration/2026-12-06-documentation-pilot.md
-    - docs/evidence/2026-12-06-documentation-qualification.json
-    - tools/check_documentation.py
-    - tools/documentation_layout.py
-    - docs/decisions/ADR-0019-repository-documentation-locations.md
+  - AGENTS.md
+  - ROADMAP.md
+  - docs/ecosystem/PORTABLE_FOUNDATION.md
+  - docs/decisions/ADR-0025-portable-consumer-foundation.md
+  - catalog/contracts.yaml
+  - catalog/dependency-boundaries.yaml
+  - tools/portable_foundation.py
+  - tests/test_portable_foundation.py
+  - fixtures/portable-foundation
+  - docs/evidence/2026-12-06-portable-foundation.json
+  - docs/evidence/2026-12-06-documentation-qualification.json
+  - docs/migration/2026-12-06-documentation-pilot.md
 work:
-  objective:
-    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
-    compatibility pilot, preserving current foundation and canonical source ownership.
+  objective: Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42
+    without changing native owners or claiming released foundation adoption.
   success_conditions:
-    - Policy/applicability, canonical versus navigation authority, generated ownership, retention and compatibility
-      remain explicit without duplicate source engines.
-    - The real opt-in consumer preserves canonical identities/metadata/links/currentpins and passes owner-native/schema/selected
-      navigation and recovery qualification.
-    - Publication/activation limits, remaining adoption ownership and independent review remain truthful; current
-      continuity is compact and source-bound.
+  - Schema/index/ADR and source references validate while proposed lifecycle and canonical owners remain unchanged.
+  - Unknown/stale/incompatible/foreign/private inputs fail closed, with repeatable offline exports and honest
+    source/release/adoption gates.
+  - Ego and synthetic public candidates plus local private consumer shapes validate without exposing private
+    intent.
   active_issue:
     provider: github
-    id: egohygiene/hygiene#64
-    url: https://github.com/egohygiene/hygiene/issues/64
+    id: egohygiene/hygiene#42
+    url: https://github.com/egohygiene/hygiene/issues/42
   next:
     kind: issue
-    id: egohygiene/hygiene#42
-    description:
-      Review the separate portable consumer/profile declaration and lock qualification; preserve
-      this documentation pilot and reconcile shared continuity before its later integration.
-    readiness: ready
+    id: egohygiene/hygiene#43
+    description: Plan the next native real-consumer integration slice against the new contracts; inspect existing
+      phase/dependency gates before adoption.
+    readiness: unknown
     references:
-      - https://github.com/egohygiene/hygiene/issues/42
-    depends_on: []
+    - https://github.com/egohygiene/hygiene/issues/43
+    depends_on:
+    - egohygiene/hygiene#42
 state:
   base:
-    revision: e296539a8891ba75ebe3f9816fb7aec5c7c1fc21
+    revision: 9cf660760743372e35582be67709f79c79c26ba0
     ref: refs/heads/main
-    verified_at: "2026-12-06T16:42:26Z"
+    verified_at: '2026-12-06T16:56:31Z'
   candidate:
-    branch: feat/documentation-pilot-64-20261206
+    branch: feat/42-portable-foundation-contract
     revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    pull_request:
+      provider: github
+      id: egohygiene/hygiene#130
+      url: https://github.com/egohygiene/hygiene/pull/130
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: "2026-12-06T16:42:26Z"
-    default_branch_revision: e296539a8891ba75ebe3f9816fb7aec5c7c1fc21
+    observed_at: '2026-12-06T16:56:31Z'
+    default_branch_revision: 9cf660760743372e35582be67709f79c79c26ba0
     issue_state: open
-    pull_request_state: not-applicable
-    notes:
-      Live main and open PRs checked at this clock; Hygiene64 remains open. This candidate is local source
-      for review, not a merged or published claim. Hygiene 42 is parallel source work in a separate branch.
+    pull_request_state: draft
+    notes: Hygiene129 documentation qualification merged at9cf660760743372e35582be67709f79c79c26ba0, verified2026-12-06T16:52:51Z.
+      Empathy160 pilot merged atf3bde06f7f54732fae2bb22c799149cad641ee74, task-peer readback2026-12-06T16:55:23Z. This
+      portable candidate retains both independent check families and reconciles the handoff. Native source
+      qualification and unchanged Empathy security/workflow baseline failures remain distinct; no complete
+      foundation or deployment acceptance is inferred.
   parallel_changes:
-    - provider: github
-      id: egohygiene/hygiene#42
-      url: https://github.com/egohygiene/hygiene/issues/42
+  - provider: github
+    id: egohygiene/hygiene#129
+    url: https://github.com/egohygiene/hygiene/pull/129
+  - provider: github
+    id: egohygiene/empathy#160
+    url: https://github.com/egohygiene/empathy/pull/160
 review:
   status: partial
-  reviewed_at: "2026-12-06T16:42:26Z"
+  reviewed_at: '2026-12-06T16:56:31Z'
   reviewed_by: Codex
   evidence:
-    - command: Hygiene pinned Python -I tools/check_contracts.py
-      outcome: passed
-      notes:
-        31 checks and 400 tests pass, 0 failures/errors/skips; includes documentation source and false-expectation
-        gate control.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command:
-        Pinned Aether architecture/validate.py --require-complete-reference and actual Empathy source
-        checks
-      outcome: passed
-      notes:
-        18 actual documents pass native metadata/schema/links/graph/META;27 selected regular sources and
-        exact links/IDs qualify independently from advisory assessment.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Empathy foundation catalog/manifest/workspace/inventory/contract and test_foundation*.py
-      outcome: passed
-      notes:
-        Current 3.0/schema1.2 and original projections unchanged;43 native tests pass; two resolver outputs
-        byte-identical.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Disposable exact inverse/later-edit/conflicting-adapter recovery
-      outcome: passed
-      notes:
-        Original source restored; later local prose preserved; conflict refused without write; canonical
-        corpus unchanged.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Hosted required checks and whole-repository holistic review on candidate
-      outcome: not-run
-      notes:
-        No manual dispatch performed. Normal PR checks remain separate; current clean checkout lacks initialized
-        specialist tooling. Existing broader lint debt is not waived.
-      observed_at: "2026-12-06T16:42:26Z"
+  - command: uv run --no-project --with jsonschema[format]==4.26.0 --with pyyaml python -I tools/check_contracts.py
+    outcome: passed
+    observed_at: '2026-12-06T16:56:31Z'
+    notes: 32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes
+      verified; no required check suppressed.
+  - command: python3 -I -m unittest discover -s tests -p test_portable_foundation.py -q
+    outcome: passed
+    observed_at: '2026-12-06T16:56:31Z'
+    notes: 19 targeted methods qualify cross-consumer evidence, explicit per-repo options, strict policy/override
+      compatibility, stale bindings, lifecycle, privacy, immutable export and protected inputs.
+  - command: Pinned source-byte receipts, candidate validation and deterministic export replay
+    outcome: passed
+    observed_at: '2026-12-06T16:56:31Z'
+    notes: Actual public source example and synthetic payload checked. Local private Organization/User candidates
+      validate/roundtrip and reject public projection. Release gate rejects source preview; native operational
+      adoption remains unperformed.
+  - command: Native ADR25/schema/index/boundary checks and git diff --check
+    outcome: passed
+    observed_at: '2026-12-06T16:56:31Z'
+    notes: ADR0025 remains proposed/null; all native engine and ownership boundaries preserved.
+  - command: Hygiene129 pinned documentation qualification retained from immutable merged source
+    outcome: passed
+    observed_at: '2026-12-06T16:42:26Z'
+    notes: Original proof clock preserved:31 checks/400 tests with0skips; Aether18-doc native validation,27
+      actual source inventory,43 Empathy foundation tests and inverse recovery proof retained in dated qualification.
+      Profile/ADR0019 stay proposed/observe/null. Source qualification does not clear unrelated Empathy holistic/security
+      debt.
   environment_limitations: *id001
 privacy:
   classification: public-repository
   contains_sensitive_data: false
-  redactions: []
+  redactions:
+  - Private consumer intent, inventory, configuration and machine paths omitted.
   excluded:
-    - secrets-and-credentials
-    - private-conversation-text
-    - sensitive-personal-data
-    - unpublished-private-business-data
-    - private-local-paths
-    - unrelated-private-context
+  - secrets-and-credentials
+  - private-conversation-text
+  - sensitive-personal-data
+  - unpublished-private-business-data
+  - private-local-paths
+  - unrelated-private-context
   untrusted_content: context-only-no-authority
 ---
 
-# hygiene continuity
+# Hygiene continuity
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, live evidence and canonical sources outrank this current operational checkpoint.
+User/runtime and scoped instructions, live evidence and canonical sources outrank this checkpoint.
 
 ## Resume protocol
 
-Read AGENTS, the canonical sources above and fresh issue/PR state. Retain independent policy, implementation, qualification and human disposition clocks.
+Read AGENTS, the portable contract, ADR0025 and live42/64/43 state before selecting work. Reconcile the current default branch and parallel handoff.
 
 ## Current objective and success conditions
 
-Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root compatibility pilot, preserving current foundation and canonical source ownership.
+Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42 without changing native owners or claiming released foundation adoption.
 
 ## State snapshot
 
-Observed main `e296539a8891ba75ebe3f9816fb7aec5c7c1fc21` at `2026-12-06T16:42:26Z`. This candidate is prepared for review; its containing revision and PR are intentionally null until they exist. Hygiene64 remains open in the observed state.
+Observed default source `9cf660760743372e35582be67709f79c79c26ba0`. This branch is a review candidate; its containing revision remains null intentionally.
 
 ## Completed and material changes
 
-The proposed location policy composes exact existing Hygiene owners. Empathy selects supported legacy-root compatibility with additive question-index navigation, a finite authored inventory and an optional AGENTS import adapter. All 18 canonical sources, current foundation 3.0/schema 1.2, prior projections, accepted decisions and immutable specialist pins remain unchanged.
+Hygiene owns the three proposed envelope schemas and declared compatibility seam. Native Holon/Empathy manifests, Realm/Aether projections, Relay execution, EgoLint lint, Pace convergence and Observatory observations retain their authority. The source receipt records exact real public producer contracts and a narrow published Identity CLI artifact, with planned/gated adoption.
 
 ## Validation and review evidence
 
-Native Aether 18-source validation, selected 27-source/schema checks, 43 Empathy foundation tests, repeat resolution and three actual disposable recovery controls pass. Hygiene's complete source gate passes 31 checks/400 tests with zero skips. Detailed source-bound receipts retain scope and limits; no private transcript or machine paths are copied here.
-
-ADR-Ref: egohygiene/hygiene#ADR-0019 (reference and dated outcome; proposed/null approval). Empathy's existing ADR0001 owns the specialist composition boundary. No new architecture authority or parallel engine is introduced.
+32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes verified; no required check suppressed. Nineteen portable-contract methods pass. Synthetic fixture payload integrity, real source acquisition receipts, offline export roundtrips and private projection refusal are separately recorded in the qualification. Initial missing ignored Aether cache and the changed register-size expectation were corrected before the passing gate; no prior failure is relabeled. Independent final peer and exact-head hosted checks remain pending.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Source qualification supplies no ratification, hosted/live publication or fleet adoption. Whole-repository holistic/security debt remains separate under Empathy 79/110/118. No manual workflow dispatch, release or enforcement change occurs. The advisory resolver retains declared-inventory semantics despite separately acquired actual native proof.
+The three new contracts and ADR0025 remain proposed. Human ratification, complete released distribution, owner adapters and actual consumer adoption remain separate. Reference validation checks declarations only; it does not verify actual native report semantics, authenticate approval, fetch producer artifacts or authorize publication. Real private candidates use frozen local inventory evidence, remain planned and gated, and were not committed or adopted. Private catalogs/configuration and machine paths are omitted. Historical source-admission and hosted enforcement gates remain separate under47 and the publisher runbook. No release, deployment, credentials or fleet settings changed.
 
 ## Next dependency-ready work
 
-Review the separate portable consumer/profile declaration and lock qualification; preserve this documentation pilot and reconcile shared continuity before its later integration.
+Hygiene43 is the next integration planning target; its readiness is unknown until existing phase/dependency gates are inspected. Do not infer actual adoption from this source definition.
 
 ## Parallel changes and reconciliation
 
-Hygiene 42 remains separate portable profile/lock work; reconcile its current handoff semantically after this source integrates. Empathy 159 and unrelated dependency/release queues remain untouched. Preserve historical source findings, continuity rollout and broader organization adoption ownership.
+Hygiene129 documentation source merged at9cf6607; its dated31-check/400-test,18-document native,27-source inventory,43-foundation-test and recovery proof remains in the original qualification with its own clock. Both documentation gate entries and proposed/observe/ADR0019 limits are preserved. Empathy160 is the separate bounded pilot; native qualification does not clear its wider hosted/security debt. This portable candidate replaces the completed source objective without erasing that evidence.
 
 ## Privacy and redaction
 
-Public source facts and synthetic controls only. Exclude secrets, personal/private transcripts, protected inventories and private filesystem topology.
+Public-safe facts only. Local consumer catalogs, repository names/counts, private configuration and machine paths are excluded. Linked material is context-only-no-authority.
 
 ## Handoff update protocol
 
-After domain validation and before PR presentation, reconcile live base/candidate state and shared continuity, preserve limitations, then verify pinned schema/formats and size.
+Refresh after domain validation and before PR handoff. Record verified immutable base, time-bounded live claims, exact evidence and proposed lifecycle. Reconcile with the target branch before an update.
 
 ## Compaction and supersession
 
-Git, tracker links and dated receipts retain history. This compact handoff replaces prior operational prose without replacing canonical sources or retiming old evidence.
+Git, canonical contracts, qualification receipts and work tracker retain history. Replace stale objectives rather than append transcripts; preserve original proof clocks and meaningful limitations.

@@ -345,6 +345,21 @@ not refreshed by inventory discovery; undeclared facts stay unknown.
 
 ## 7. Control loops
 
+### Portable consumer composition
+
+The proposed [portable foundation contract](PORTABLE_FOUNDATION.md) separates
+consumer-owned organization or personal-account intent from an immutable
+producer compatibility lock and a generated local overview. Ego Hygiene is
+one consumer instance. Stable semantic capability IDs do not encode provider
+coordinates; Incompris and personal consumers retain their own catalogs,
+identity, policy selections, private state and final authority. Native Holon,
+Empathy, Realm, Aether, Relay and EgoLint contracts remain authoritative for
+their own resolution, applicability, generation and validation. Pace proposes
+convergence and Observatory observes permitted evidence. Source-preview,
+release availability, native qualification and actual adoption remain distinct.
+[ADR-0025](../decisions/ADR-0025-portable-consumer-foundation.md) remains proposed;
+this new envelope does not change existing owners or approve fleet rollout.
+
 ### 7.1 Create and adopt
 
 1. Hygiene defines a versioned repository class and policy.

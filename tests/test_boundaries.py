@@ -33,7 +33,7 @@ class DependencyBoundaryContractTests(unittest.TestCase):
                 self.register, self.catalog, self.contract_index
             ),
         )
-        self.assertEqual(30, len(self.register["relationships"]))
+        self.assertEqual(31, len(self.register["relationships"]))
 
     def test_organization_export_boundary_is_narrow_and_immutable(self) -> None:
         relation = next(row for row in self.register["relationships"]

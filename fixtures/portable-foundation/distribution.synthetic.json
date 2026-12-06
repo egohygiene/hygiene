@@ -1,0 +1,56 @@
+{
+  "schema_version": "egohygiene.foundation-distribution/v1",
+  "id": "example.foundation",
+  "version": "1.0.0-alpha.1",
+  "lifecycle": "source-preview",
+  "capabilities": [
+    {
+      "id": "repository-foundation",
+      "native_id": "example/foundation@1.0.0",
+      "producer": {
+        "provider": "github",
+        "name": "example-producer/foundation"
+      },
+      "required": true,
+      "artifact": {
+        "type": "schema",
+        "uri": "https://example.invalid/fixture/artifact.json",
+        "revision": "1.0.0",
+        "sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+        "visibility": "public"
+      },
+      "contracts": [
+        {
+          "id": "synthetic.example-contract/v1",
+          "version": "1.0.0"
+        }
+      ],
+      "profiles": [
+        "minimal"
+      ],
+      "supported_overrides": [
+        {
+          "key": "observe-only",
+          "allowed_values": [
+            true
+          ]
+        }
+      ],
+      "requires": [],
+      "availability": "available",
+      "lifecycle": "supported",
+      "replacement": null,
+      "assurance": {
+        "provenance": "unavailable",
+        "checksum": "unavailable",
+        "signature": "unavailable",
+        "sbom": "unavailable"
+      },
+      "assurance_evidence": [],
+      "migration": "Review the owner plan and previous state before applying; fixture only.",
+      "rollback": "Use the owner rollback and retain later consumer edits; fixture only."
+    }
+  ],
+  "migration": "Review both profile and distribution changes with owner qualification.",
+  "rollback": "Restore both previous bindings through each owner rollback; retain evidence and later edits."
+}
