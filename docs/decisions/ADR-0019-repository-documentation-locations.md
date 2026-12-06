@@ -129,6 +129,22 @@ records consistently with the existing schema. Continuity retains its exact
 merged source above. Profile/helper/output hashes are rebound together; this
 does not change the requirements-only composition or human disposition.
 
+## 2026-12-06 qualification checkpoint
+
+The [dated compatibility qualification](../migration/2026-12-06-documentation-pilot.md)
+and [source-bound receipt](../evidence/2026-12-06-documentation-qualification.json)
+record actual later execution separately from the original unexecuted source
+checkpoint above. Current Empathy foundation is `3.0.0` with schema `1.2.0`;
+the older `2.0.0` observation remains historical.
+
+The opt-in pilot selects the already supported `legacy-root` path, keeping all
+18 canonical documents, stable IDs, metadata, dependencies, source citations and
+existing generated projections unchanged. Native Aether checks and explicit
+navigation/ownership/recovery qualification exercise that selected path. No
+Aether source repair is required for the demonstrated compatible layout.
+Proposed profile/ADR disposition, approval null and broader adoption gates remain
+unchanged; neither merge nor passing source checks supplies ratification.
+
 ## Replacement or exit strategy
 
 Consumers remain on existing paths/pins until a reviewed compatible selection.

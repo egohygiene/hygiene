@@ -1,6 +1,6 @@
 {
   "schema": "egohygiene.repository-documentation-examples/v1",
-  "status": "synthetic-not-executed",
+  "status": "synthetic-expectations",
   "cases": [
     {
       "id": "concise-linked",
@@ -29,10 +29,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -44,10 +41,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -74,9 +68,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -88,9 +80,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -116,9 +106,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -160,10 +148,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -175,10 +160,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -205,9 +187,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -219,9 +199,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -247,9 +225,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -291,10 +267,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -306,10 +279,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -336,9 +306,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -350,9 +318,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -378,9 +344,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -402,9 +366,7 @@
         "architecture_selected": true,
         "layout_exception": null
       },
-      "expected_codes": [
-        "PROMOTE_DURABLE_CONTENT"
-      ],
+      "expected_codes": ["PROMOTE_DURABLE_CONTENT"],
       "expected_state": "review_required",
       "expected_continuity_assessment": {
         "assessment_date": "2026-11-12",
@@ -438,10 +400,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -453,10 +412,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -483,10 +439,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md",
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "imports": ["AGENTS.md", "docs/architecture/ARCHITECTURE.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -498,9 +451,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -526,9 +477,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -536,9 +485,7 @@
         "architecture_selected": true,
         "layout_exception": null
       },
-      "expected_codes": [
-        "CLAUDE_IMPORTS"
-      ],
+      "expected_codes": ["CLAUDE_IMPORTS"],
       "expected_state": "review_required",
       "expected_continuity_assessment": {
         "assessment_date": "2026-11-12",
@@ -572,10 +519,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -587,10 +531,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -617,9 +558,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -644,9 +583,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "ARCHITECTURE.md"
-            ],
+            "links": ["ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -688,10 +625,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -703,10 +637,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -733,9 +664,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -747,9 +676,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -845,10 +772,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -860,10 +784,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -890,9 +811,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -904,9 +823,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -932,9 +849,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -953,9 +868,7 @@
           ]
         }
       },
-      "expected_codes": [
-        "EXCEPTION_REQUIRES_OWNER_REVIEW"
-      ],
+      "expected_codes": ["EXCEPTION_REQUIRES_OWNER_REVIEW"],
       "expected_state": "review_required",
       "expected_continuity_assessment": {
         "assessment_date": "2026-11-12",
@@ -989,10 +902,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1004,10 +914,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1034,9 +941,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -1048,9 +953,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -1076,9 +979,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -1120,10 +1021,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/README.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/README.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1135,10 +1033,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1165,9 +1060,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -1179,9 +1072,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -1207,9 +1098,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
@@ -1230,9 +1119,7 @@
       "input": {
         "visibility": "private"
       },
-      "expected_codes": [
-        "SOURCE_NOT_ADMITTED"
-      ],
+      "expected_codes": ["SOURCE_NOT_ADMITTED"],
       "expected_state": "unavailable",
       "expected_continuity_assessment": null
     },
@@ -1263,10 +1150,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/index.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["docs/index.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1278,10 +1162,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "CONTINUITY.md",
-              "ARCHITECTURE.md"
-            ],
+            "links": ["CONTINUITY.md", "ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           },
@@ -1308,9 +1189,7 @@
             "links": [],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
-            "imports": [
-              "AGENTS.md"
-            ],
+            "imports": ["AGENTS.md"],
             "first_nonblank_line": "@AGENTS.md",
             "provider_content": false
           },
@@ -1322,9 +1201,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change",
             "canonical_id": "architecture-detail"
@@ -1350,9 +1227,7 @@
             "ownership": "repository",
             "state": "present",
             "file_kind": "regular",
-            "links": [
-              "docs/architecture/ARCHITECTURE.md"
-            ],
+            "links": ["docs/architecture/ARCHITECTURE.md"],
             "question": "Which declared concern does this source answer?",
             "update_path": "reviewed repository change"
           }
