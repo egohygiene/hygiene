@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-06T16:54:16Z'
+  updated_at: '2026-12-06T16:55:39Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -77,7 +77,7 @@ state:
   base:
     revision: 9cf660760743372e35582be67709f79c79c26ba0
     ref: refs/heads/main
-    verified_at: '2026-12-06T16:54:16Z'
+    verified_at: '2026-12-06T16:55:39Z'
   candidate:
     branch: feat/42-portable-foundation-contract
     revision: null
@@ -85,7 +85,7 @@ state:
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-06T16:54:16Z'
+    observed_at: '2026-12-06T16:55:39Z'
     default_branch_revision: 9cf660760743372e35582be67709f79c79c26ba0
     issue_state: open
     pull_request_state: not-applicable
@@ -101,28 +101,28 @@ state:
     url: https://github.com/egohygiene/empathy/pull/160
 review:
   status: partial
-  reviewed_at: '2026-12-06T16:54:16Z'
+  reviewed_at: '2026-12-06T16:55:39Z'
   reviewed_by: Codex
   evidence:
   - command: uv run --no-project --with jsonschema[format]==4.26.0 --with pyyaml python -I tools/check_contracts.py
     outcome: passed
-    observed_at: '2026-12-06T16:54:16Z'
-    notes: 30 checks, 415 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes
+    observed_at: '2026-12-06T16:55:39Z'
+    notes: 32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes
       verified; no required check suppressed.
   - command: python3 -I -m unittest discover -s tests -p test_portable_foundation.py -q
     outcome: passed
-    observed_at: '2026-12-06T16:54:16Z'
+    observed_at: '2026-12-06T16:55:39Z'
     notes: 19 targeted methods qualify cross-consumer evidence, explicit per-repo options, strict policy/override
       compatibility, stale bindings, lifecycle, privacy, immutable export and protected inputs.
   - command: Pinned source-byte receipts, candidate validation and deterministic export replay
     outcome: passed
-    observed_at: '2026-12-06T16:54:16Z'
+    observed_at: '2026-12-06T16:55:39Z'
     notes: Actual public source example and synthetic payload checked. Local private Organization/User candidates
       validate/roundtrip and reject public projection. Release gate rejects source preview; native operational
       adoption remains unperformed.
   - command: Native ADR25/schema/index/boundary checks and git diff --check
     outcome: passed
-    observed_at: '2026-12-06T16:54:16Z'
+    observed_at: '2026-12-06T16:55:39Z'
     notes: ADR0025 remains proposed/null; all native engine and ownership boundaries preserved.
   - command: Hygiene129 pinned documentation qualification retained from immutable merged source
     outcome: passed
@@ -171,7 +171,7 @@ Hygiene owns the three proposed envelope schemas and declared compatibility seam
 
 ## Validation and review evidence
 
-30 checks, 415 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes verified; no required check suppressed. Nineteen portable-contract methods pass. Synthetic fixture payload integrity, real source acquisition receipts, offline export roundtrips and private projection refusal are separately recorded in the qualification. Initial missing ignored Aether cache and the changed register-size expectation were corrected before the passing gate; no prior failure is relabeled. Independent final peer and exact-head hosted checks remain pending.
+32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes verified; no required check suppressed. Nineteen portable-contract methods pass. Synthetic fixture payload integrity, real source acquisition receipts, offline export roundtrips and private projection refusal are separately recorded in the qualification. Initial missing ignored Aether cache and the changed register-size expectation were corrected before the passing gate; no prior failure is relabeled. Independent final peer and exact-head hosted checks remain pending.
 
 ## Blockers, risks, unknowns, and deferred work
 

@@ -30,6 +30,15 @@ The [organization roadmap](organization/ROADMAP.md) composes fleet strategy by r
 
 ## Current work and publication handoff
 
+The portable consumer foundation definition is qualified under
+[#42](https://github.com/egohygiene/hygiene/issues/42): the proposed
+[consumer/distribution/native-state boundary](docs/ecosystem/PORTABLE_FOUNDATION.md)
+separates instance intent from producer ownership. Its
+[source qualification](docs/evidence/2026-12-06-portable-foundation.json) retains
+unavailable/release/native-adoption gates. [#43](https://github.com/egohygiene/hygiene/issues/43)
+remains the broader real-consumer integration sequence; contract validation
+alone does not complete that rollout.
+
 The selected reference defects have merged source and focused local acceptance.
 Issues #80–#84 are closed as completed; this does not ratify their proposed
 profiles or establish fleet, hosted or publication acceptance.

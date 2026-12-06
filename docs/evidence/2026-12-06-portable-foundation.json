@@ -2,7 +2,7 @@
   "schema_version": "egohygiene.portable-foundation-qualification/v1alpha1",
   "observed_at": "2026-12-06T16:48:10Z",
   "scope": "Hygiene42 proposed contract definition and offline declaration qualification; not native integration/adoption or a released complete foundation.",
-  "base_revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+  "base_revision": "9cf660760743372e35582be67709f79c79c26ba0",
   "source_state": "working candidate; immutable final source is the containing reviewed commit",
   "contract_ids": [
     "egohygiene.organization-consumer/v1",
@@ -22,14 +22,14 @@
       "skips": 0
     },
     "complete_gate": {
-      "checks": 30,
-      "tests": 415,
+      "checks": 32,
+      "tests": 419,
       "failures": 0,
       "errors": 0,
       "skips": 0,
       "status": "passed",
-      "source_revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
-      "source_dirty": true
+      "source_revision": "837ce6f1c48cebea8a3c39e183e6cee9660f1926",
+      "source_dirty": false
     },
     "schema_meta_validation": "passed",
     "adr25_native_metadata_and_schema": "passed",
@@ -68,5 +68,13 @@
     "Frozen local consumer inventories are not claims of current provider inventory or selected production configuration.",
     "No private catalog, repository identity/count, configuration, path, credential or raw local validation report is included.",
     "No hosted control plane, provider mutation, release, deployment or fleet rollout was performed."
-  ]
+  ],
+  "reconciliation": {
+    "documentation_pr": 129,
+    "merge": "9cf660760743372e35582be67709f79c79c26ba0",
+    "documentation_checks": "both retained alongside portable fixture gate",
+    "documentation_proof_clock": "2026-12-06T16:42:26Z",
+    "native_doc_evidence": "docs/evidence/2026-12-06-documentation-qualification.json",
+    "source42_peer": "root-authored source approved at58e2668136bffba204435d36a4e370ce4fa2d6d7; final metadata/rebase follow-up required"
+  }
 }
