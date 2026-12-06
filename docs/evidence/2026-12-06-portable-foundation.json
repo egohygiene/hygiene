@@ -1,0 +1,72 @@
+{
+  "schema_version": "egohygiene.portable-foundation-qualification/v1alpha1",
+  "observed_at": "2026-12-06T16:48:10Z",
+  "scope": "Hygiene42 proposed contract definition and offline declaration qualification; not native integration/adoption or a released complete foundation.",
+  "base_revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+  "source_state": "working candidate; immutable final source is the containing reviewed commit",
+  "contract_ids": [
+    "egohygiene.organization-consumer/v1",
+    "egohygiene.foundation-distribution/v1",
+    "egohygiene.organization-resolved-state/v1"
+  ],
+  "schemas": {
+    "organization-consumer.v1alpha1.schema.json": "f5235e4ae85b57cc8ce2e3c60c223ef0dbacc5e550ab50dc46c1c2581f79eeea",
+    "organization-resolved-state.v1alpha1.schema.json": "6d0b3afc969652e640d00c2038a61f578681617ce0401bda952f03659352f129",
+    "foundation-distribution.v1alpha1.schema.json": "945c96af121e1621ed94342f458c8ac856da02e0b7a94367544aea49cd7c0247"
+  },
+  "checks": {
+    "portable_contract_methods": {
+      "run": 19,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    "complete_gate": {
+      "checks": 30,
+      "tests": 415,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "status": "passed",
+      "source_revision": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+      "source_dirty": true
+    },
+    "schema_meta_validation": "passed",
+    "adr25_native_metadata_and_schema": "passed",
+    "contract_index": "passed",
+    "dependency_register_and_generated_view": "passed",
+    "source_candidate": "validated and gated; exact public acquisition references in producer-source-receipt.json",
+    "synthetic_external_clean_checkout": "passed offline; synthetic artifact actual-byte digest checked",
+    "organization_and_user_shapes": "passed",
+    "deterministic_private_mode_export_and_roundtrip": "passed; no network and overwrite refused",
+    "source_preview_release_gate": "rejected with PF-RELEASE-GATE as expected",
+    "private_incompris_candidate": "validated locally against immutable public producer selections and frozen consumer inventory; private projection rejected; no adoption",
+    "personal_szmyty_candidate": "validated locally as User against the same public selections; private projection rejected; no adoption"
+  },
+  "initial_failures": {
+    "missing_ignored_release_owner_cache": "Corrected by preparing three exact Aether8a2a3d08f3aa9da3847bd5277843506ab855192e files and verifying every lock digest.",
+    "register_count_expectation": "Updated existing count for newly proposed required relationship31; no rule weakened."
+  },
+  "acceptance": {
+    "consumer_schema_and_contract": "implemented",
+    "distribution_lock_schema": "implemented",
+    "stable_semantic_capability_identity": "implemented",
+    "current_producer_representation": "implemented with source/release scope and availability explicit",
+    "consumer_owned_intent_and_private_state": "implemented; private candidates kept outside public source",
+    "explicit_unknown_stale_incompatible_unavailable_deprecated": "qualified by negative controls",
+    "profile_and_distribution_upgrade_rollback": "defined; native execution/recovery retained",
+    "holon_manifest_relationship": "documented without modifying native manifests, closure or unmanaged ownership refusal",
+    "ego_consumer_validation": "passed source-preview declaration candidate; no adoption",
+    "synthetic_external_validation": "passed offline",
+    "private_incompris_validation": "passed locally without publishing candidate/catalog/repository facts",
+    "canonical_ownership": "explicit for all requested owners plus Empathy and Mantle"
+  },
+  "limits": [
+    "All three contracts and ADR0025 remain proposed; approval null.",
+    "Complete published foundation, native adapter qualification, acquisition, authentic approvals and actual adoption remain separate gates.",
+    "Native report/ownership evidence is subject/input-bound metadata. Actual bytes, results and signatures require independent owner verification.",
+    "Frozen local consumer inventories are not claims of current provider inventory or selected production configuration.",
+    "No private catalog, repository identity/count, configuration, path, credential or raw local validation report is included.",
+    "No hosted control plane, provider mutation, release, deployment or fleet rollout was performed."
+  ]
+}

@@ -232,3 +232,17 @@ Changes to dependency direction, ownership, allowed interface types, or a
 forbidden relationship require an architecture review. Routine additions of a
 new released version under an existing relationship do not redefine this
 register.
+
+## Portable consumer composition
+
+`RELATIONSHIP-031` records the proposed portable consumer/profile, distribution
+lock and local overview boundary under
+[ADR-0025](../decisions/ADR-0025-portable-consumer-foundation.md). It remains
+`required` with no active contract pin while the envelope is proposed. The
+organization-specific register keeps its existing Ego Hygiene consumer scope;
+the [portable schemas](PORTABLE_FOUNDATION.md) themselves accept arbitrary
+producer and consumer coordinates, including personal accounts. This does not
+grant unknown integrations or move native resolution, materialization,
+applicability, validation, convergence, observation or publication authority.
+Consumer-specific catalogs, policy choices, private knowledge and runtime
+credentials remain outside reusable producer source.

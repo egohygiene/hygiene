@@ -1,0 +1,4 @@
+{
+  "schema": "synthetic.example-contract/v1",
+  "purpose": "Offline contract fixture; not a real release or producer artifact."
+}

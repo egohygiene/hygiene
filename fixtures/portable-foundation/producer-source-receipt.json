@@ -1,0 +1,212 @@
+{
+  "schema_version": "egohygiene.portable-foundation-producer-source-receipt/v1alpha1",
+  "observed_on": "2026-12-06",
+  "scope": "Read-only public immutable source/release acquisition and declarations-only example validation. Not release, native conformance, adopted foundation or human approval.",
+  "distribution": {
+    "id": "egohygiene.foundation-source",
+    "version": "1.0.0-alpha.1",
+    "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4"
+  },
+  "consumer_profile": {
+    "id": "egohygiene",
+    "version": "1.0.0-alpha.1",
+    "sha256": "e1ae6c48155dca303da3db82b08334abc389f6fcdc1c41d7833648dea459e04a"
+  },
+  "selected_repository": "egohygiene/empathy",
+  "public_repository_heads": {
+    "hygiene": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+    "holon": "569262f64373e73a4caca766a244e0922d95fc0c",
+    "empathy": "f86590fa101afcdbec8d56f337f91601a2ada905",
+    "aether": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139",
+    "realm": "f23dd2307fbb7401b1834f47e9cd069b3e340f09",
+    "relay": "047bb9909d00a480815afc312ea07edb8848e365",
+    "egolint": "31aa222490c6849286cd1801c10f6b8b075698d8",
+    "identity": "65510244485f42c971e09ba6671eff7403cb96a0"
+  },
+  "producer_selections": [
+    {
+      "capability_id": "architecture-context",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/hygiene"
+      },
+      "source_commit": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+      "path": "catalog/repository-context.json",
+      "artifact_sha256": "9d183d8b0c70573adcd17bbd77fa15a42e2c3142c9a5869c73e3e436d1d07063",
+      "artifact_bytes": 3983,
+      "native_id": "egohygiene.repository-context/v2",
+      "native_version": "2.0.0",
+      "version_authority": "Registered owner contract egohygiene.repository-context/v2 plus exact descriptor context_version2.0.0; generator identity is not the contract identity.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Existing Holon semantic key. Pins the Hygiene repository-context composition descriptor under registered proposed owner contract egohygiene.repository-context/v2, including its named proposed continuity-policy input; no architecture ratification or current context generation is inferred.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired",
+      "contract_identity_evidence": [
+        {
+          "path": "catalog/contracts.yaml",
+          "source_commit": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+          "sha256": "172915813be7019033de35aa8480eb66966e3acb6dc374b855948d4de1c16dc8",
+          "uri": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/catalog/contracts.yaml"
+        },
+        {
+          "path": "schemas/repository-context.v2.schema.json",
+          "source_commit": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+          "sha256": "e005216e7d15191f6d7017b4471bcd7380ff40412af51c0aa516a65bdf39c057",
+          "uri": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/schemas/repository-context.v2.schema.json"
+        }
+      ]
+    },
+    {
+      "capability_id": "repository-bootstrap",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/holon"
+      },
+      "source_commit": "569262f64373e73a4caca766a244e0922d95fc0c",
+      "path": "schemas/foundation-manifest.v1.schema.json",
+      "artifact_sha256": "863c26946a633e1c8e2e782006e16185d5ca417c5df4cfb58a9fd549f9790cf1",
+      "artifact_bytes": 2287,
+      "native_id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "native_version": "1.0.0",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Proposed portable distribution alias for Holon manifest grammar; not a new native Holon capability key. This source schema is not a released materialization executable.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "community-health",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/empathy"
+      },
+      "source_commit": "f86590fa101afcdbec8d56f337f91601a2ada905",
+      "path": "foundation/catalog.json",
+      "artifact_sha256": "b9d7388be197f52757b5f6b82e0b1261c55ce9a194604d41a884f41266bc8f81",
+      "artifact_bytes": 18500,
+      "native_id": "empathy/repository-foundation",
+      "native_version": "3.0.0",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": "universal",
+      "scope_and_limit": "Existing Holon semantic key. The actual Empathy native ID/version is empathy/repository-foundation@3.0.0, separate from authoring schema1.2.0. Universal required files and native profile closure remain Empathy-owned.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "aether-agents",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/aether"
+      },
+      "source_commit": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139",
+      "path": "dist/skills/create-decisions-document/distribution-manifest.v1.json",
+      "artifact_sha256": "8155daef3e1fd818fb12375bb9b23a85f634cd0a756384800fea0a6892a71cae",
+      "artifact_bytes": 3121,
+      "native_id": "skill/create-decisions-document",
+      "native_version": "2.1.0",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Existing Holon semantic key, narrowed here to one actual first-party skill distribution descriptor. Does not claim the complete Aether agent/projection package, install the skill, or ratify the Hygiene policy it references.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "realm-devcontainer",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/realm"
+      },
+      "source_commit": "f23dd2307fbb7401b1834f47e9cd069b3e340f09",
+      "path": "profiles/base.profile.json",
+      "artifact_sha256": "77a6ad9b5f13aaeece62c89bdfe9750637d1b15dd8682bd4d25a000dd34d77bf",
+      "artifact_bytes": 402,
+      "native_id": "base",
+      "native_version": "1.0.0",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": "base",
+      "scope_and_limit": "Existing Holon semantic key. Selects the native base profile authoring declaration with schema1.0.0, not a published OCI image, Dev Container feature or evaluated workstation. Realm retains resolution/toolchain/environment semantics.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "relay-ci",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/relay"
+      },
+      "source_commit": "047bb9909d00a480815afc312ea07edb8848e365",
+      "path": "catalog/repository-continuity-preflight.json",
+      "artifact_sha256": "b7a55a65b88c44b05313a59a6edf4a3197771da3cbd178dc458216ef1fb566df",
+      "artifact_bytes": 6501,
+      "native_id": "relay.repository-continuity-preflight-profile/v1",
+      "native_version": "1.0.0-alpha.1",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Existing Holon semantic key, bounded here to the proposed observe-stage continuity preflight descriptor. Its own frozen upstream input refs stay unchanged; no current all-producer compatibility, required-mode activation or publication is asserted.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "egolint-quality",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/egolint"
+      },
+      "source_commit": "31aa222490c6849286cd1801c10f6b8b075698d8",
+      "path": ".config/rules/repository-continuity.v1.toml",
+      "artifact_sha256": "c4a9bb056526d0176428b47167fd5b4b29ad1803ef1f53b223c43adf4b186528",
+      "artifact_bytes": 6294,
+      "native_id": "EGOLINT_REPOSITORY_CONTINUITY",
+      "native_version": "0.1.0-alpha.1",
+      "version_authority": "Exact producer descriptor field, not an inferred release version.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Existing Holon semantic key, bounded to the existing continuity rule catalog0.1.0-alpha.1. The rule catalog and its frozen upstream policy refs are source inputs, not a released EgoLint CLI or proof of consumer conformance.",
+      "operational_distribution": "unavailable in this source-only selection; public source bytes were actually acquired"
+    },
+    {
+      "capability_id": "identity-cli",
+      "producer": {
+        "provider": "github",
+        "name": "egohygiene/identity"
+      },
+      "source_commit": "aaad8839104704cf57bfa846539b3b875421e03d",
+      "path": "identity-1.0.0-linux-x86_64-gnu.tar.gz",
+      "artifact_sha256": "f8a961790b959fc683b215729c20c743399c7b1d4d8aadf8b1a30e8c3663532a",
+      "artifact_bytes": 1838753,
+      "native_id": "identity",
+      "native_version": "1.0.0",
+      "version_authority": "Published v1.0.0 release and Cargo package identity at the resolved release commit.",
+      "source_bytes_acquired": true,
+      "selected_profile": null,
+      "scope_and_limit": "Proposed portable distribution alias, not an existing Holon capability key. Actual public Linux x86_64 GNU CLI archive acquired and SHA256 verified against GitHub release metadata. No native execution, current brand-kit schema/package compatibility, Identity asset selection or platform adoption inferred.",
+      "operational_distribution": "available public historical CLI archive; consuming platform qualification remains pending"
+    }
+  ],
+  "repository_catalog": {
+    "source_commit": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+    "path": "catalog/repositories.yaml",
+    "sha256": "9bac787932d0b015a4d640510e488da3c0e24c9bbe8ccdf33f9f56b36ef1bd5c",
+    "bytes": 42488
+  },
+  "validation": {
+    "schema_version": "egohygiene.portable-foundation-check/v1alpha1",
+    "valid": true,
+    "readiness": "gated",
+    "diagnostics": [
+      "PF-NATIVE-QUALIFICATION-PENDING",
+      "PF-SOURCE-PREVIEW",
+      "PF-UNAVAILABLE"
+    ],
+    "authority": "declarations-only",
+    "artifact_integrity": "not-verified",
+    "native_conformance": "not-verified",
+    "adoption_authorized": false,
+    "publication_authorized": false
+  },
+  "compatibility_boundary": "No blanket compatibility for these current producer heads is asserted. Empty requires arrays add no replacement native dependency graph; Holon, Empathy and each domain owner retain resolution, applicability and their existing frozen input relationships. All repository adoption entries remain planned.",
+  "availability_boundary": "Source-contract bytes are actually public and hashed. Operational availability is unavailable for those descriptor-only selections. The one available artifact is the historical Identity1.0.0 Linux CLI release archive in its stated limited scope. The overall distribution remains source-preview.",
+  "assurance_boundary": "SHA256 source/archive bytes were independently computed during acquisition, but no assurance_evidence artifact is asserted by this portable declaration. Therefore per-capability assurance remains unknown/unavailable. No authenticity, signature or SBOM assurance is borrowed from metadata or unrelated current-source evidence.",
+  "profile_boundary": "Only Empathy universal and Realm base are selected, directly from actual native catalog/profile declarations. Other profile choices are null. Portable aliases repository-bootstrap and identity-cli are explicitly proposed mappings, not fabricated native Holon capability IDs.",
+  "privacy_boundary": "Only already-public repository coordinates and bytes used. No private consumer profile, namespace inventory, credential, business configuration or machine path is included."
+}

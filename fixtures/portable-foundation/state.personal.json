@@ -1,0 +1,35 @@
+{
+  "schema_version": "egohygiene.organization-resolved-state/v1",
+  "profile": {
+    "id": "example.personal",
+    "version": "1.0.0-alpha.1",
+    "sha256": "b310247d7d18dbab8365c9cbab9bffffe436bd33c5604cf8065d2c40ad5edb8a"
+  },
+  "distribution": {
+    "id": "example.foundation",
+    "version": "1.0.0-alpha.1",
+    "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91"
+  },
+  "generated": true,
+  "repositories": [
+    {
+      "repository": {
+        "provider": "github",
+        "name": "example-person/.github"
+      },
+      "capabilities": [
+        {
+          "id": "repository-foundation",
+          "artifact_sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+          "status": "planned",
+          "evidence": []
+        }
+      ],
+      "ownership": [],
+      "native_state": [],
+      "exceptions": []
+    }
+  ],
+  "rollback": null,
+  "evidence": []
+}

@@ -3,7 +3,7 @@
   "status": "proposed",
   "organization": "egohygiene",
   "canonical_repository": "egohygiene/hygiene",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "contracts": [
     {
       "id": "egohygiene.architecture-decision/v1",
@@ -298,6 +298,30 @@
       "title": "Content metadata and attributed editorial evidence",
       "owner": "egohygiene/hygiene",
       "source": "schemas/content-quality-evidence.v1.schema.json",
+      "status": "proposed",
+      "visibility": "public"
+    },
+    {
+      "id": "egohygiene.organization-consumer/v1",
+      "title": "Portable organization or personal consumer intent",
+      "owner": "egohygiene/hygiene",
+      "source": "schemas/organization-consumer.v1alpha1.schema.json",
+      "status": "proposed",
+      "visibility": "public"
+    },
+    {
+      "id": "egohygiene.foundation-distribution/v1",
+      "title": "Immutable foundation compatibility distribution lock",
+      "owner": "egohygiene/hygiene",
+      "source": "schemas/foundation-distribution.v1alpha1.schema.json",
+      "status": "proposed",
+      "visibility": "public"
+    },
+    {
+      "id": "egohygiene.organization-resolved-state/v1",
+      "title": "Consumer-local overview referencing native owner state",
+      "owner": "egohygiene/hygiene",
+      "source": "schemas/organization-resolved-state.v1alpha1.schema.json",
       "status": "proposed",
       "visibility": "public"
     }

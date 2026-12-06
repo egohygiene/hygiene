@@ -1,0 +1,56 @@
+{
+  "schema_version": "egohygiene.organization-consumer/v1",
+  "id": "example.personal",
+  "version": "1.0.0-alpha.1",
+  "display_name": "Synthetic personal consumer",
+  "kind": "User",
+  "provider": {
+    "provider": "github",
+    "login": "example-person",
+    "kind": "User"
+  },
+  "control_repository": {
+    "provider": "github",
+    "name": "example-person/.github"
+  },
+  "repository_catalog": {
+    "type": "catalog",
+    "uri": "https://example.invalid/fixture/artifact.json",
+    "revision": "1.0.0",
+    "sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+    "visibility": "public"
+  },
+  "distribution": {
+    "id": "example.foundation",
+    "version": "1.0.0-alpha.1",
+    "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91"
+  },
+  "policy_selections": [],
+  "capability_defaults": [
+    "repository-foundation"
+  ],
+  "capabilities": [
+    {
+      "id": "repository-foundation",
+      "selection": "required",
+      "profile": "minimal",
+      "overrides": []
+    }
+  ],
+  "repository_selections": [
+    {
+      "repository": {
+        "provider": "github",
+        "name": "example-person/.github"
+      },
+      "include": [],
+      "exclude": []
+    }
+  ],
+  "privacy": {
+    "visibility": "public",
+    "publication": "deny",
+    "private_knowledge": "consumer-owned"
+  },
+  "exceptions": []
+}

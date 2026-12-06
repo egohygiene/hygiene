@@ -4,7 +4,7 @@
 
 - Architecture release: `architecture-v0.1.0`
 - Governing decision: `ADR-0001`
-- Relationships: `30`
+- Relationships: `31`
 - Active exceptions: `0`
 
 ## Rules
@@ -54,6 +54,7 @@
 | `RELATIONSHIP-028` | `egohygiene/holon` | `egohygiene/antidote` | immutable site-suite materialization and public provenance consumed by the repository-owned Antidote publication build; final routes and deployment remain Antidote-owned | `package`, `schema`, `generated-projection` | _required_ | `immutable` |
 | `RELATIONSHIP-029` | `egohygiene/beacon` | `egohygiene/antidote` | optional producer-owned publication profile, inspection and packaging adapter; native Antidote builds remain standalone and no publication authority is transferred | `package`, `schema` | _required_ | `immutable` |
 | `RELATIONSHIP-030` | `egohygiene/egohygiene.io` | `egohygiene/.github` | organization Intelligence-only sealed static export consumed by the organization-owned publisher; website remains UI compositor, and model/policy facts, project hosting, deployment and recovery retain their distinct owners | `schema`, `generated-projection` | _required_ | `immutable` |
+| `RELATIONSHIP-031` | `egohygiene/hygiene` | `egohygiene/holon`, `egohygiene/realm`, `egohygiene/pace`, `egohygiene/observatory` | proposed portable consumer intent, immutable distribution compatibility and generated overview contracts; native owner engines and consumer authority remain unchanged | `schema` | _required_ | `immutable` |
 
 ## Forbidden direct dependencies
 
