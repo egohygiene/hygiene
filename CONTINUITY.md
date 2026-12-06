@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-06T16:55:39Z'
+  updated_at: '2026-12-06T16:56:31Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -77,21 +77,26 @@ state:
   base:
     revision: 9cf660760743372e35582be67709f79c79c26ba0
     ref: refs/heads/main
-    verified_at: '2026-12-06T16:55:39Z'
+    verified_at: '2026-12-06T16:56:31Z'
   candidate:
     branch: feat/42-portable-foundation-contract
     revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    pull_request:
+      provider: github
+      id: egohygiene/hygiene#130
+      url: https://github.com/egohygiene/hygiene/pull/130
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-06T16:55:39Z'
+    observed_at: '2026-12-06T16:56:31Z'
     default_branch_revision: 9cf660760743372e35582be67709f79c79c26ba0
     issue_state: open
-    pull_request_state: not-applicable
+    pull_request_state: draft
     notes: Hygiene129 documentation qualification merged at9cf660760743372e35582be67709f79c79c26ba0, verified2026-12-06T16:52:51Z.
-      This portable candidate retains both independent check families and reconciles the handoff. Empathy160
-      pilot has separate source and hosted status; no complete foundation or deployment acceptance is inferred.
+      Empathy160 pilot merged atf3bde06f7f54732fae2bb22c799149cad641ee74, verified2026-12-06T16:56:00Z. This
+      portable candidate retains both independent check families and reconciles the handoff. Native source
+      qualification and unchanged Empathy security/workflow baseline failures remain distinct; no complete
+      foundation or deployment acceptance is inferred.
   parallel_changes:
   - provider: github
     id: egohygiene/hygiene#129
@@ -101,28 +106,28 @@ state:
     url: https://github.com/egohygiene/empathy/pull/160
 review:
   status: partial
-  reviewed_at: '2026-12-06T16:55:39Z'
+  reviewed_at: '2026-12-06T16:56:31Z'
   reviewed_by: Codex
   evidence:
   - command: uv run --no-project --with jsonschema[format]==4.26.0 --with pyyaml python -I tools/check_contracts.py
     outcome: passed
-    observed_at: '2026-12-06T16:55:39Z'
+    observed_at: '2026-12-06T16:56:31Z'
     notes: 32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes
       verified; no required check suppressed.
   - command: python3 -I -m unittest discover -s tests -p test_portable_foundation.py -q
     outcome: passed
-    observed_at: '2026-12-06T16:55:39Z'
+    observed_at: '2026-12-06T16:56:31Z'
     notes: 19 targeted methods qualify cross-consumer evidence, explicit per-repo options, strict policy/override
       compatibility, stale bindings, lifecycle, privacy, immutable export and protected inputs.
   - command: Pinned source-byte receipts, candidate validation and deterministic export replay
     outcome: passed
-    observed_at: '2026-12-06T16:55:39Z'
+    observed_at: '2026-12-06T16:56:31Z'
     notes: Actual public source example and synthetic payload checked. Local private Organization/User candidates
       validate/roundtrip and reject public projection. Release gate rejects source preview; native operational
       adoption remains unperformed.
   - command: Native ADR25/schema/index/boundary checks and git diff --check
     outcome: passed
-    observed_at: '2026-12-06T16:55:39Z'
+    observed_at: '2026-12-06T16:56:31Z'
     notes: ADR0025 remains proposed/null; all native engine and ownership boundaries preserved.
   - command: Hygiene129 pinned documentation qualification retained from immutable merged source
     outcome: passed

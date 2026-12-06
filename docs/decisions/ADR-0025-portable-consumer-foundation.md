@@ -9,7 +9,7 @@ visibility: public
 owners:
   - egohygiene/hygiene
 issue: https://github.com/egohygiene/hygiene/issues/42
-pull_request: null
+pull_request: https://github.com/egohygiene/hygiene/pull/130
 related:
   - ADR-0001
   - ADR-0002
