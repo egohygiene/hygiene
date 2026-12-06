@@ -1,6 +1,6 @@
 {
   "schema_version": "egohygiene.portable-foundation-qualification/v1alpha1",
-  "observed_at": "2026-12-06T16:48:10Z",
+  "observed_at": "2026-12-06T16:58:02Z",
   "scope": "Hygiene42 proposed contract definition and offline declaration qualification; not native integration/adoption or a released complete foundation.",
   "base_revision": "9cf660760743372e35582be67709f79c79c26ba0",
   "source_state": "working candidate; immutable final source is the containing reviewed commit",
@@ -29,7 +29,8 @@
       "skips": 0,
       "status": "passed",
       "source_revision": "837ce6f1c48cebea8a3c39e183e6cee9660f1926",
-      "source_dirty": false
+      "source_dirty": false,
+      "observed_at": "2026-12-06T16:58:02Z"
     },
     "schema_meta_validation": "passed",
     "adr25_native_metadata_and_schema": "passed",
@@ -75,6 +76,8 @@
     "documentation_checks": "both retained alongside portable fixture gate",
     "documentation_proof_clock": "2026-12-06T16:42:26Z",
     "native_doc_evidence": "docs/evidence/2026-12-06-documentation-qualification.json",
-    "source42_peer": "root-authored source approved at58e2668136bffba204435d36a4e370ce4fa2d6d7; final metadata/rebase follow-up required"
-  }
+    "source42_peer": "root-authored source approved at58e2668136bffba204435d36a4e370ce4fa2d6d7; final metadata/rebase follow-up required",
+    "observed_at": "2026-12-06T16:58:02Z"
+  },
+  "initial_observed_at": "2026-12-06T16:48:10Z"
 }
