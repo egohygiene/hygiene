@@ -1,7 +1,4 @@
-"""Authored regression scenarios for the optional local documentation adapter.
-
-These scenarios are unexecuted at the source-only policy checkpoint.
-"""
+"""Regression scenarios for the optional local documentation adapter."""
 
 from __future__ import annotations
 
@@ -11,6 +8,8 @@ import importlib.util
 import json
 from pathlib import Path
 import sys
+import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -122,6 +121,39 @@ class RepositoryDocumentationTests(unittest.TestCase):
         with patch.object(Path, "read_bytes", read_owned):
             result = documentation_layout.assess(copy.deepcopy(self.baseline))
         self.assertEqual("advisory", result["state"])
+
+    def test_cli_rejects_symlink_and_protected_content_without_echoing_it(self) -> None:
+        sentinel = "synthetic-protected-payload-must-not-escape"
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "inventory.json"
+            source.write_text(json.dumps({"visibility": "private", "payload": sentinel}))
+            link = Path(directory) / "link.json"
+            link.symlink_to(source)
+            for path, expected in ((source, 2), (link, 2)):
+                result = subprocess.run([sys.executable, str(ROOT / "tools/documentation_layout.py"), str(path)],
+                                        text=True, capture_output=True, timeout=5)
+                self.assertEqual(expected, result.returncode)
+                self.assertNotIn(sentinel, result.stdout + result.stderr)
+
+    def test_schema_contract_and_native_examples_share_expected_dispositions(self) -> None:
+        spec = importlib.util.spec_from_file_location("check_documentation", ROOT / "tools/check_documentation.py")
+        checker = importlib.util.module_from_spec(spec)
+        # The normal CLI has its tools directory on sys.path; bind that same
+        # exact imported reference for this in-process regression.
+        with patch.dict(sys.modules, {"documentation_layout": documentation_layout}):
+            spec.loader.exec_module(checker)
+        self.assertEqual(16, checker.validate_profile())
+        self.assertEqual(len(self.examples["cases"]), checker.validate_examples())
+        candidate = copy.deepcopy(self.examples)
+        candidate["cases"][0]["expected_state"] = "review_required"
+        real_parse = checker.layout.parse
+
+        def changed_expectations(content):
+            result = real_parse(content)
+            return candidate if result.get("schema") == candidate["schema"] else result
+
+        with patch.object(checker.layout, "parse", side_effect=changed_expectations), self.assertRaises(ValueError):
+            checker.validate_examples()
 
 
 if __name__ == "__main__":

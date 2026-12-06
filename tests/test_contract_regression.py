@@ -113,6 +113,16 @@ class ContractRegressionGateTests(unittest.TestCase):
             "failed", self.check_result(report, "continuity-profile")["status"]
         )
 
+    def test_false_documentation_expectation_fails_even_when_unit_suite_passes(self) -> None:
+        target = self.repository / "fixtures/repository-documentation/examples.json"
+        value = json.loads(target.read_text(encoding="utf-8"))
+        value["cases"][0]["expected_state"] = "review_required"
+        target.write_text(json.dumps(value), encoding="utf-8")
+        result, report = self.run_gate()
+        self.assertNotEqual(0, result.returncode)
+        self.assertEqual("passed", self.check_result(report, "unit-tests")["status"])
+        self.assertEqual("failed", self.check_result(report, "documentation-fixtures")["status"])
+
     def test_stale_generated_output_fails_while_unit_tests_still_pass(self) -> None:
         target = self.repository / "docs" / "generated" / "DEPENDENCY_BOUNDARIES.md"
         target.write_text(

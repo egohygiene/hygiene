@@ -5,8 +5,10 @@ Status: **proposed `1.0.0-alpha.1`; observe only; approval absent**.
 Owner: `egohygiene/hygiene`. Governing proposal:
 [ADR-0019](../decisions/ADR-0019-repository-documentation-locations.md).
 This is the policy checkpoint for [#64](https://github.com/egohygiene/hygiene/issues/64),
-under [#76](https://github.com/egohygiene/hygiene/issues/76). It does not activate a
-fleet rule, relocate documents, or complete the later Aether/Empathy pilot.
+under [#76](https://github.com/egohygiene/hygiene/issues/76). The
+[qualified compatibility pilot](../migration/2026-12-06-documentation-pilot.md)
+records the later Aether/Empathy checkpoint separately. Neither source
+integration nor that opt-in pilot activates a fleet rule or ratifies this policy.
 
 The [versioned profile](../../catalog/repository-documentation-profile.json),
 [profile schema](../../schemas/repository-documentation-profile.v1.schema.json),
@@ -30,24 +32,24 @@ Aether owns architecture-set profiles, stable IDs, front matter, dependency
 closure, and content validation. This location contract neither selects all 18
 documents nor replaces an existing accepted discoverable alternative.
 
-| Category | Proposed location or compatibility | Authority and update path |
-| --- | --- | --- |
-| Orientation | Root `README.md` | Repository facts and local prose; reviewed repository change. |
-| Shared agent entry | Root `AGENTS.md` | Repository-owned instructions; preserve local content and pinned managed blocks. |
-| Current handoff | Root `CONTINUITY.md` | Repository-owned compact state under Aether's selected continuity contract. |
-| Claude adapter | Regular root `CLAUDE.md` when explicitly selected | Provider compatibility; first nonblank line `@AGENTS.md`. |
-| Root architecture entry | `ARCHITECTURE.md` | Detailed canonical source in a declared legacy layout; navigation to that source in a nested layout. |
-| Documentation index | `docs/README.md` or a declared established index | Question-oriented navigation to applicable canonical sources. |
-| Structural architecture | Selected `docs/architecture/**`, established root files, or declared exception | Repository-owned details with Aether-owned identity/metadata semantics. |
-| Mission and change admission | Selected `PURPOSE.md` concern in that corpus | Reuse purpose, scope, limits, and a practical change-admission test; do not introduce competing MISSION authority. |
-| Decisions | Existing `docs/decisions/` and index | Accepted ADR policy v1.2.0; preserve dispositions, IDs, lineage and human approval evidence. |
-| Guides and procedures | `docs/guides/` or established declared location | Durable instructions, with prerequisites and an update owner. |
-| Reference and contracts | `docs/reference/` or established declared location | Owning source retains schemas/specifications; link generated copies to exact sources. |
-| Design explanations | `docs/design/`, selected architecture, or established location | Select PRDs, whitepapers and detailed specifications only when useful. |
-| Audit/validation evidence | `audits/`, `docs/evidence/`, or established evidence location | Dated, source-bound observations with scope, qualification and reopenable originals. |
-| Retained work reports | `docs/evidence/`, `docs/development/`, or established location | Promote lengthy useful implementation explanations/diagnostics; link from navigation rather than copying a session. |
-| Archive | `docs/archive/` or established historical location | Preserve dates, provenance, stable citations and a pointer to current sources. |
-| Temporary agent notes | Outside versioned source | Disposable scratch; promote durable requirements, decisions and proof before handoff. |
+| Category                     | Proposed location or compatibility                                             | Authority and update path                                                                                           |
+| ---------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| Orientation                  | Root `README.md`                                                               | Repository facts and local prose; reviewed repository change.                                                       |
+| Shared agent entry           | Root `AGENTS.md`                                                               | Repository-owned instructions; preserve local content and pinned managed blocks.                                    |
+| Current handoff              | Root `CONTINUITY.md`                                                           | Repository-owned compact state under Aether's selected continuity contract.                                         |
+| Claude adapter               | Regular root `CLAUDE.md` when explicitly selected                              | Provider compatibility; first nonblank line `@AGENTS.md`.                                                           |
+| Root architecture entry      | `ARCHITECTURE.md`                                                              | Detailed canonical source in a declared legacy layout; navigation to that source in a nested layout.                |
+| Documentation index          | `docs/README.md` or a declared established index                               | Question-oriented navigation to applicable canonical sources.                                                       |
+| Structural architecture      | Selected `docs/architecture/**`, established root files, or declared exception | Repository-owned details with Aether-owned identity/metadata semantics.                                             |
+| Mission and change admission | Selected `PURPOSE.md` concern in that corpus                                   | Reuse purpose, scope, limits, and a practical change-admission test; do not introduce competing MISSION authority.  |
+| Decisions                    | Existing `docs/decisions/` and index                                           | Accepted ADR policy v1.2.0; preserve dispositions, IDs, lineage and human approval evidence.                        |
+| Guides and procedures        | `docs/guides/` or established declared location                                | Durable instructions, with prerequisites and an update owner.                                                       |
+| Reference and contracts      | `docs/reference/` or established declared location                             | Owning source retains schemas/specifications; link generated copies to exact sources.                               |
+| Design explanations          | `docs/design/`, selected architecture, or established location                 | Select PRDs, whitepapers and detailed specifications only when useful.                                              |
+| Audit/validation evidence    | `audits/`, `docs/evidence/`, or established evidence location                  | Dated, source-bound observations with scope, qualification and reopenable originals.                                |
+| Retained work reports        | `docs/evidence/`, `docs/development/`, or established location                 | Promote lengthy useful implementation explanations/diagnostics; link from navigation rather than copying a session. |
+| Archive                      | `docs/archive/` or established historical location                             | Preserve dates, provenance, stable citations and a pointer to current sources.                                      |
+| Temporary agent notes        | Outside versioned source                                                       | Disposable scratch; promote durable requirements, decisions and proof before handoff.                               |
 
 These are question/authority categories, not a universal required filename list.
 An omitted optional concern is different from a missing selected dependency.
@@ -150,8 +152,12 @@ checks and reporting remain with their existing owners.
 The [self-contained synthetic cases](../../fixtures/repository-documentation/examples.json)
 cover concise and justified-rich READMEs, durable scratch, eager Claude imports,
 legacy root compatibility, spaces/Unicode, proposed exceptions, unknown and
-archived applicability, and protected input. Expectations are authored examples,
-not results from execution. Tests, helper execution, builds, CI, production
-discovery and Aether content qualification are deferred under the current user
-instruction. See the [consumer migration map](../migration/2026-11-12-documentation-layout.md)
-for exact inspected source pins, sequencing, preservation and rollback gates.
+archived applicability, and protected input. Expectations remain authored
+examples; the [dated qualification](../migration/2026-12-06-documentation-pilot.md)
+records their actual execution separately from the original source checkpoint.
+`tools/check_documentation.py validate-profile` and `validate-fixtures` check
+the existing schemas, exact composed owner bytes and all 11 expected cases;
+both are part of the complete contract gate. These source checks preserve the
+reference's advisory-only semantics. The
+[original consumer migration map](../migration/2026-11-12-documentation-layout.md)
+retains its actual source pins, observation dates and migration requirements.
