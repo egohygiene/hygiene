@@ -93,7 +93,7 @@ state:
     issue_state: open
     pull_request_state: draft
     notes: Hygiene129 documentation qualification merged at9cf660760743372e35582be67709f79c79c26ba0, verified2026-12-06T16:52:51Z.
-      Empathy160 pilot merged atf3bde06f7f54732fae2bb22c799149cad641ee74, verified2026-12-06T16:56:00Z. This
+      Empathy160 pilot merged atf3bde06f7f54732fae2bb22c799149cad641ee74, task-peer readback2026-12-06T16:55:23Z. This
       portable candidate retains both independent check families and reconciles the handoff. Native source
       qualification and unchanged Empathy security/workflow baseline failures remain distinct; no complete
       foundation or deployment acceptance is inferred.
