@@ -30,6 +30,7 @@ REFERENCE_CHECKS = (
     ("organization-roadmap", "organization_roadmap.py", "validate"),
     ("organization-roadmap-generated", "organization_roadmap.py", "check-generated"),
     ("catalog", "catalog.py", "validate"),
+    ("public-inventory-generated", "public_inventory.py", "check-generated"),
     (
         "catalog-generated",
         "catalog.py",
