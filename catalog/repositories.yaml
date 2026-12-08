@@ -38,7 +38,7 @@
         "repository_id": 1196401336,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/.github"
       },
       "next_gate": {
@@ -79,7 +79,7 @@
         "repository_id": 1315637692,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/aether"
       },
       "next_gate": {
@@ -117,7 +117,7 @@
         "repository_id": 1315637967,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/holon"
       },
       "next_gate": {
@@ -164,7 +164,7 @@
         "repository_id": 1315637988,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/hygiene"
       },
       "next_gate": {
@@ -208,7 +208,7 @@
         "repository_id": 1325309565,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/observatory"
       },
       "next_gate": {
@@ -253,7 +253,7 @@
         "repository_id": 1315637735,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/pace"
       },
       "next_gate": {
@@ -297,7 +297,7 @@
         "repository_id": 1341342928,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/sanctuary"
       },
       "next_gate": {
@@ -338,7 +338,7 @@
         "repository_id": 1315144197,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/egolint"
       },
       "next_gate": {
@@ -382,7 +382,7 @@
         "repository_id": 1315637648,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/empathy"
       },
       "next_gate": {
@@ -423,7 +423,7 @@
         "repository_id": 1320127077,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/mantle"
       },
       "next_gate": {
@@ -469,7 +469,7 @@
         "repository_id": 1315637781,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/realm"
       },
       "next_gate": {
@@ -509,7 +509,7 @@
         "repository_id": 1321918958,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/relay"
       },
       "next_gate": {
@@ -558,7 +558,7 @@
         "repository_id": 1340174644,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/filament"
       },
       "next_gate": {
@@ -599,7 +599,7 @@
         "repository_id": 1315637894,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/aniflow"
       },
       "next_gate": {
@@ -643,7 +643,7 @@
         "repository_id": 1315637921,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/beacon"
       },
       "next_gate": {
@@ -690,7 +690,7 @@
         "repository_id": 1333207724,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/flow"
       },
       "next_gate": {
@@ -732,7 +732,7 @@
         "repository_id": 1324450169,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/optiflow"
       },
       "next_gate": {
@@ -772,7 +772,7 @@
         "repository_id": 1187580231,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/renderflow"
       },
       "next_gate": {
@@ -808,7 +808,7 @@
         "repository_id": 1320228396,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/akashic"
       },
       "next_gate": {
@@ -847,7 +847,7 @@
         "repository_id": 1315681605,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/athena"
       },
       "next_gate": {
@@ -885,7 +885,7 @@
         "repository_id": 1315637844,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/mindcap"
       },
       "next_gate": {
@@ -926,7 +926,7 @@
         "repository_id": 1315637864,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/mindgarden"
       },
       "next_gate": {
@@ -964,7 +964,7 @@
         "repository_id": 1247115338,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/reflector"
       },
       "next_gate": {
@@ -1037,7 +1037,7 @@
         "repository_id": 1315637826,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/identity"
       },
       "next_gate": {
@@ -1081,7 +1081,7 @@
         "repository_id": 1318861461,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/store"
       },
       "next_gate": {
@@ -1130,7 +1130,7 @@
         "repository_id": 1318535423,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/egohygiene.io"
       },
       "next_gate": {
@@ -1179,7 +1179,7 @@
         "repository_id": 1347532537,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/antidote"
       }
     },
@@ -1220,8 +1220,84 @@
         "repository_id": 1344564036,
         "default_branch": "main",
         "archived": false,
-        "observed_at": "2026-11-09T14:06:57Z",
+        "observed_at": "2026-12-08T00:13:07Z",
         "source_url": "https://api.github.com/repos/egohygiene/civics"
+      }
+    },
+    {
+      "name": "deckystream",
+      "plane": "unknown",
+      "owns": [
+        "local OBS control through a versioned CLI and Go API facade",
+        "managed Steam Deck and Decky capture, audio, recording and streaming controls",
+        "consumer-owned installer, update and recovery projections"
+      ],
+      "excludes": [],
+      "outputs": [
+        "versioned OBS CLI and Go API facade",
+        "Decky plugin and installer/runtime candidate artifacts"
+      ],
+      "full_name": "egohygiene/deckystream",
+      "visibility": "public",
+      "lifecycle": "unknown",
+      "maturity": "unknown",
+      "source_url": "https://github.com/egohygiene/deckystream",
+      "consumes": [],
+      "domains": [],
+      "role_evidence": [
+        "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/README.md",
+        "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/ARCHITECTURE.md"
+      ],
+      "next_gate": {
+        "state": "source-declared",
+        "description": "Owner professional v1 sequence: protection-helper repair and release/installer preparation; actual device, provider and release qualification remains separate.",
+        "source_url": "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/ROADMAP.md",
+        "source_observed_at": "2026-12-08"
+      },
+      "public_observation": {
+        "repository_id": 1467389697,
+        "default_branch": "main",
+        "archived": false,
+        "observed_at": "2026-12-08T00:13:07Z",
+        "source_url": "https://api.github.com/repos/egohygiene/deckystream"
+      }
+    },
+    {
+      "name": "ethics",
+      "plane": "unknown",
+      "owns": [
+        "source-attributed AI evidence and research publication",
+        "versioned evidence schemas, bounded discovery candidates and validation/materialization",
+        "static accessible evidence explorer and quantitative views"
+      ],
+      "excludes": [],
+      "outputs": [
+        "versioned public evidence JSON and SHA-256 manifest",
+        "independently deployed static evidence and research site"
+      ],
+      "full_name": "egohygiene/ethics",
+      "visibility": "public",
+      "lifecycle": "unknown",
+      "maturity": "unknown",
+      "source_url": "https://github.com/egohygiene/ethics",
+      "consumes": [],
+      "domains": [],
+      "role_evidence": [
+        "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/README.md",
+        "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/ARCHITECTURE.md"
+      ],
+      "next_gate": {
+        "state": "source-declared",
+        "description": "Independent human source review and separately scoped follow-on evidence adapters, measured workflow experiments and broader evidence coverage.",
+        "source_url": "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/ROADMAP.md",
+        "source_observed_at": "2026-12-08"
+      },
+      "public_observation": {
+        "repository_id": 1459424887,
+        "default_branch": "main",
+        "archived": false,
+        "observed_at": "2026-12-08T00:13:07Z",
+        "source_url": "https://api.github.com/repos/egohygiene/ethics"
       }
     }
   ],
@@ -1281,13 +1357,13 @@
       "title": "Identity, product, and experience"
     }
   ],
-  "repository_count": 29,
+  "repository_count": 31,
   "public_inventory": {
-    "observed_at": "2026-11-09T14:06:57Z",
+    "observed_at": "2026-12-08T00:13:07Z",
     "source": {
+      "completeness": "complete",
       "provider": "github",
       "scope": "public",
-      "completeness": "complete",
       "url": "https://api.github.com/orgs/egohygiene/repos?type=public&per_page=100"
     }
   }

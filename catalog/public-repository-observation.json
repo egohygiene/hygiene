@@ -1,209 +1,223 @@
 {
-  "schema": "egohygiene.repository-public-discovery/v1",
+  "observed_at": "2026-12-08T00:13:07Z",
   "organization": "egohygiene",
-  "observed_at": "2026-11-09T14:06:57Z",
-  "source": {
-    "provider": "github",
-    "scope": "public",
-    "completeness": "complete",
-    "url": "https://api.github.com/orgs/egohygiene/repos?type=public&per_page=100"
-  },
   "repositories": [
     {
-      "repository_id": 1196401336,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/.github",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1196401336,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637692,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/aether",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637692,
+      "visibility": "public"
     },
     {
-      "repository_id": 1320228396,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/akashic",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1320228396,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637894,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/aniflow",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637894,
+      "visibility": "public"
     },
     {
-      "repository_id": 1347532537,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/antidote",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1347532537,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315681605,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/athena",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315681605,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637921,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/beacon",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637921,
+      "visibility": "public"
     },
     {
-      "repository_id": 1344564036,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/civics",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1344564036,
+      "visibility": "public"
     },
     {
-      "repository_id": 1318535423,
+      "archived": false,
+      "default_branch": "main",
+      "full_name": "egohygiene/deckystream",
+      "repository_id": 1467389697,
+      "visibility": "public"
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/egohygiene.io",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1318535423,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315144197,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/egolint",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315144197,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637648,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/empathy",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637648,
+      "visibility": "public"
     },
     {
-      "repository_id": 1340174644,
+      "archived": false,
+      "default_branch": "main",
+      "full_name": "egohygiene/ethics",
+      "repository_id": 1459424887,
+      "visibility": "public"
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/filament",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1340174644,
+      "visibility": "public"
     },
     {
-      "repository_id": 1333207724,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/flow",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1333207724,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637967,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/holon",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637967,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637988,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/hygiene",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637988,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637826,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/identity",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637826,
+      "visibility": "public"
     },
     {
-      "repository_id": 1320127077,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/mantle",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1320127077,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637844,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/mindcap",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637844,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637864,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/mindgarden",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637864,
+      "visibility": "public"
     },
     {
-      "repository_id": 1325309565,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/observatory",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1325309565,
+      "visibility": "public"
     },
     {
-      "repository_id": 1324450169,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/optiflow",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1324450169,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637735,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/pace",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637735,
+      "visibility": "public"
     },
     {
-      "repository_id": 1315637781,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/realm",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1315637781,
+      "visibility": "public"
     },
     {
-      "repository_id": 1247115338,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/reflector",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1247115338,
+      "visibility": "public"
     },
     {
-      "repository_id": 1321918958,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/relay",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1321918958,
+      "visibility": "public"
     },
     {
-      "repository_id": 1187580231,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/renderflow",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1187580231,
+      "visibility": "public"
     },
     {
-      "repository_id": 1341342928,
+      "archived": false,
+      "default_branch": "main",
       "full_name": "egohygiene/sanctuary",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false
+      "repository_id": 1341342928,
+      "visibility": "public"
     },
     {
-      "repository_id": 1318861461,
-      "full_name": "egohygiene/store",
-      "visibility": "public",
+      "archived": false,
       "default_branch": "main",
-      "archived": false
+      "full_name": "egohygiene/store",
+      "repository_id": 1318861461,
+      "visibility": "public"
     }
-  ]
+  ],
+  "schema": "egohygiene.repository-public-discovery/v1",
+  "source": {
+    "completeness": "complete",
+    "provider": "github",
+    "scope": "public",
+    "url": "https://api.github.com/orgs/egohygiene/repos?type=public&per_page=100"
+  }
 }
