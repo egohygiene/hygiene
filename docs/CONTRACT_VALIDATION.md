@@ -44,6 +44,12 @@ without applying it. Generated context checks retain the artifact's recorded
 source revision; they check regeneration from current canonical inputs, not
 authentication of that historical revision.
 
+The public-inventory check calls the existing `check-generated` owner CLI and
+requires exact reviewed-public projection bytes. Public admission/drift/privacy
+regressions join normal unit discovery. No live discovery or process-clock
+freshness condition is added to this deterministic gate; an actual checkpoint
+selects its public capture and evaluation boundary explicitly.
+
 Every check reports its own result. Later checks continue after an earlier
 failure, while any failed check keeps the aggregate nonzero. A planning failure
 or interruption leaves `complete: false`. `complete: true` means all planned

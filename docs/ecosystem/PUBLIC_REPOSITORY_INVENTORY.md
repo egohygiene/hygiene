@@ -23,13 +23,16 @@ helper source at one immutable Hygiene revision. They do not derive a new
 registry, enumerate protected repositories or turn inventory admission into
 conformance. A missing repository has no inferred visibility or reason.
 
-The 2026-11-09 public endpoint observation contains 28 public repositories.
-That is a dated public result, never a fixed future organization total.
+The public endpoint observation at `2026-12-08T00:13:07Z` contains 30 public
+repositories. That is a dated public result, never a fixed future organization
+total. It adds `deckystream` and `ethics` to the earlier 28-row observation;
+the remaining identities, stable provider IDs, default branches and archive
+flags match. An independent public-only read at `00:14:52–53Z` agreed.
 [`public-repository-observation.json`](../../catalog/public-repository-observation.json)
 retains only public identity metadata from the unauthenticated GitHub organization
-endpoint with `type=public`, page size 100; the response was shorter than a page.
-Independent public-only connector discovery agreed. No authorized private
-inventory was acquired. A future capture must follow all pages and declare
+endpoint with `type=public`, page size 100. The response had no next-page link;
+every selected record was explicitly public. No private inventory was acquired.
+A future capture must follow all pages and declare
 `partial` when complete discovery cannot be established.
 
 `egohygiene/egohygiene.io` is canonical, with the declared historical alias
@@ -52,6 +55,15 @@ dated source declarations, not freshly verified readiness or remaining-work
 claims. Native source coverage, acceptance, publication and human approvals
 remain independent. Original ADR-0001 and its approval-null patch are untouched.
 
+The two added owners cite exact README, architecture and roadmap revisions.
+`deckystream` owns its local OBS CLI/facade and managed Steam Deck/Decky
+controller/install/recovery surfaces. `ethics` owns its static evidence/research
+site, versioned data and bounded discovery/validation/materialization. Their
+compatible Hygiene plane, lifecycle and maturity are `unknown`; provider
+visibility and owner prose cannot silently classify those fields. Their next
+gates are dated owner roadmap declarations, not freshly verified issue state.
+No new cross-repository runtime relationship is inferred.
+
 ## Offline adapter
 
 The standard-library adapter is [`tools/public_inventory.py`](../../tools/public_inventory.py).
@@ -67,7 +79,7 @@ python3 -I tools/public_inventory.py project
 python3 -I tools/public_inventory.py check-generated
 python3 -I tools/public_inventory.py check \
   --discovery catalog/public-repository-observation.json \
-  --as-of 2026-11-09T14:06:57Z --maximum-age-seconds 604800
+  --as-of 2026-12-08T00:13:07Z --maximum-age-seconds 604800
 ```
 
 `project` writes the derived public artifact atomically and refuses to overwrite
@@ -117,10 +129,21 @@ allowlisted identity or assigns a role; review the bounded catalog change first.
 
 ## Review boundary
 
-This implementation pass performs source inspection and static schema/syntax
-checks only. The commands above, regression cases, native/runtime compatibility,
-scheduled/hosted execution and actual downstream intake remain unexecuted.
-The public JSON was authored as a data projection without executing the new
-adapter; `check-generated` remains the deferred executable parity gate.
-Policy proposal and authoring completeness do not establish ratification,
-conformance, provider execution or production freshness.
+The [runtime qualification](../evidence/2026-12-08-public-inventory.json)
+records actual unauthenticated public discovery, native `project`,
+`check-generated` and `check` execution, cross-directory exact output, source
+protection and privacy/drift controls. The clean functional source passes all
+33 native checks and 431 tests with zero failures, errors or skips, including
+12 public-inventory methods. Canonical/public/discovery schemas were validated
+with full format support. The owner gate now checks deterministic public
+projection parity; it performs no discovery or wall-clock freshness check.
+
+The original static-only qualification remains historical in Git. The new
+capture refreshes public identity metadata only. Dated roles/gates, unknown
+classification, ADR/profile proposal status, historical consumer bindings and
+older audit/sanity model clocks remain separate. The inventory receipt is one
+scoped input to the pinned Aether checkpoint contract, not a complete
+organization audit. Scheduled cadence, actual private inventory, consumer
+adoption, hosted/publication and human ratification are not supplied by this
+local qualification. Relay #153 and the website-owned UI/export handoff own
+the next actual public artifact integration.

@@ -26,7 +26,7 @@ affected_contracts:
   - egohygiene.repository-public-discovery/v1
   - egohygiene.repository-public-drift/v1
   - egohygiene.organization-checkpoints/v1
-implementation_status: in_progress
+implementation_status: implemented
 evidence:
   - type: issue
     url: https://github.com/egohygiene/hygiene/issues/36
@@ -40,6 +40,9 @@ evidence:
   - type: documentation
     url: https://github.com/egohygiene/civics/blob/c95596afc206e38b3c5b1f80a3ccbae46326daa8/ARCHITECTURE.md
     description: Owner-declared static civic knowledge graph and public/private evidence boundaries.
+  - type: validation
+    url: https://github.com/egohygiene/hygiene/blob/29c94ea5fecb1e677d817a02ee62072c2fdcbef5/tests/test_public_inventory.py
+    description: Clean source runtime qualification of public admission, privacy, drift, aliases and native CLI boundaries.
 exceptions: []
 approval: null
 ---
@@ -93,11 +96,17 @@ a repository disappeared. Execution and retention still need consumer adapters.
 
 ## Implementation and evidence links
 
-The canonical catalog, derived public projection, offline inventory adapter,
-owner schemas and checkpoint profile implement the bounded source seam. The
-public endpoint observation and immutable owner documents supply the dated
-evidence. Static schema/syntax and peer review are separate from unexecuted
-adapter, regression, native, scheduled, hosted and publication acceptance.
+The initial canonical catalog, derived public projection, offline inventory
+adapter, owner schemas and checkpoint profile established the bounded source
+seam with static-only evidence. That original qualification remains historical.
+
+The [2026-12-08 UTC qualification](../evidence/2026-12-08-public-inventory.json)
+adds actual public-only discovery, 12 runtime methods and complete native gate
+execution at clean source `29c94ea5fecb1e677d817a02ee62072c2fdcbef5`: 33 checks,
+431 tests and zero failures/errors/skips. The source-backed additions retain
+unknown classification rather than promoting identity admission into lifecycle
+or maturity. Actual scheduled cadence, private inventory, downstream adoption,
+hosted/publication and human disposition remain separate.
 
 ## Replacement or exit strategy
 
@@ -109,8 +118,8 @@ never replaces a valid comparison baseline.
 
 ## Follow-up work
 
-Review the proposed profile and unknown lifecycle/next-gate source declarations.
-Qualify executable parity, privacy/failure cases and consumer intake in the
-deferred validation pass. Pace owns reconciliation proposals; Observatory owns
+Review the proposed profile and unknown classification/next-gate declarations.
+Qualify actual consumer intake, scheduled/hosted recurrence and retained
+baselines in their owning adapters. Pace owns reconciliation proposals; Observatory owns
 observation/reporting; Relay owns execution/retention. Actual human disposition
 and final publication stay with their existing owners.
