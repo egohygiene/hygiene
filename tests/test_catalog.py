@@ -20,8 +20,8 @@ class CatalogContractTests(unittest.TestCase):
 
     def test_current_catalog_is_valid(self) -> None:
         self.assertEqual([], catalog.validate_catalog(self.source))
-        self.assertEqual(29, len(self.source["repositories"]))
-        self.assertEqual(29, self.source["repository_count"])
+        self.assertEqual(31, len(self.source["repositories"]))
+        self.assertEqual(31, self.source["repository_count"])
 
     def test_duplicate_repository_is_rejected(self) -> None:
         candidate = copy.deepcopy(self.source)

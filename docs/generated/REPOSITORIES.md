@@ -4,7 +4,7 @@
 
 - Architecture release: `architecture-v0.1.0`
 - Observed: `2026-11-09`
-- Current repositories: `29`
+- Current repositories: `31`
 
 ## Architecture and control
 
@@ -64,6 +64,13 @@
 | [`identity`](https://github.com/egohygiene/identity) | seed | seed | brand systems, design tokens, voice, public metadata, generated creative assets | product UI implementation, raw asset archives | token packages, brand assets, metadata and voice packages |
 | [`store`](https://github.com/egohygiene/store) | active | active | provider-neutral storefront, commerce ports and adapters, store deployment | main website content, fulfillment, manufacturing, hosted checkout | storefront application, route and deployment contract |
 | [`egohygiene.io`](https://github.com/egohygiene/egohygiene.io) | unknown | unassessed-after-rename | public website, documentation application, playground, shared web packages, organization Intelligence UI and sealed static export | store commerce logic, generic publishing engine | public website, documentation site, shared web packages, organization Intelligence-only sealed static export |
+
+## Unclassified owner declarations
+
+| Repository | Lifecycle | Maturity | Owns | Does not own | Outputs |
+| --- | --- | --- | --- | --- | --- |
+| [`deckystream`](https://github.com/egohygiene/deckystream) | unknown | unknown | local OBS control through a versioned CLI and Go API facade, managed Steam Deck and Decky capture, audio, recording and streaming controls, consumer-owned installer, update and recovery projections |  | versioned OBS CLI and Go API facade, Decky plugin and installer/runtime candidate artifacts |
+| [`ethics`](https://github.com/egohygiene/ethics) | unknown | unknown | source-attributed AI evidence and research publication, versioned evidence schemas, bounded discovery candidates and validation/materialization, static accessible evidence explorer and quantitative views |  | versioned public evidence JSON and SHA-256 manifest, independently deployed static evidence and research site |
 
 ## Deferred repository boundaries
 

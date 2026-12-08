@@ -39,6 +39,17 @@ unavailable/release/native-adoption gates. [#43](https://github.com/egohygiene/h
 remains the broader real-consumer integration sequence; contract validation
 alone does not complete that rollout.
 
+The public inventory minimum under [#36](https://github.com/egohygiene/hygiene/issues/36)
+now has [fresh public capture and native runtime qualification](docs/evidence/2026-12-08-public-inventory.json):
+30 explicit public identities at `2026-12-08T00:13:07Z`, including source-backed
+`deckystream` and `ethics` admission with unknown classification. The clean
+functional checkpoint passes 33 checks and 431 tests with no failures, errors
+or skips. Historical role/gate clocks remain distinct from refreshed identity
+metadata. The proposed profile/ADR0016, actual cadence/retention, protected
+inventory and downstream adoption gates remain open. Relay #153 owns the next
+public fleet artifact; this source change does not move model, UI or `.github`
+publication ownership.
+
 The selected reference defects have merged source and focused local acceptance.
 Issues #80–#84 are closed as completed; this does not ratify their proposed
 profiles or establish fleet, hosted or publication acceptance.

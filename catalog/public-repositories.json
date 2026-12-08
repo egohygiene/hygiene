@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-09T14:06:57Z",
+  "observed_at": "2026-12-08T00:13:07Z",
   "organization": "egohygiene",
   "repositories": [
     {
@@ -301,6 +301,41 @@
       "visibility": "public"
     },
     {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "full_name": "egohygiene/deckystream",
+      "name": "deckystream",
+      "next_gate": {
+        "description": "Owner professional v1 sequence: protection-helper repair and release/installer preparation; actual device, provider and release qualification remains separate.",
+        "source_observed_at": "2026-12-08",
+        "source_url": "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/ROADMAP.md",
+        "state": "source-declared"
+      },
+      "repository_id": 1467389697,
+      "role": {
+        "evidence": [
+          "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/README.md",
+          "https://github.com/egohygiene/deckystream/blob/aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f/ARCHITECTURE.md"
+        ],
+        "excludes": [],
+        "lifecycle": "unknown",
+        "maturity": "unknown",
+        "outputs": [
+          "versioned OBS CLI and Go API facade",
+          "Decky plugin and installer/runtime candidate artifacts"
+        ],
+        "owns": [
+          "local OBS control through a versioned CLI and Go API facade",
+          "managed Steam Deck and Decky capture, audio, recording and streaming controls",
+          "consumer-owned installer, update and recovery projections"
+        ],
+        "plane": "unknown"
+      },
+      "source_url": "https://github.com/egohygiene/deckystream",
+      "visibility": "public"
+    },
+    {
       "aliases": [
         "website"
       ],
@@ -415,6 +450,41 @@
         "plane": "developer-runtime"
       },
       "source_url": "https://github.com/egohygiene/empathy",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "full_name": "egohygiene/ethics",
+      "name": "ethics",
+      "next_gate": {
+        "description": "Independent human source review and separately scoped follow-on evidence adapters, measured workflow experiments and broader evidence coverage.",
+        "source_observed_at": "2026-12-08",
+        "source_url": "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/ROADMAP.md",
+        "state": "source-declared"
+      },
+      "repository_id": 1459424887,
+      "role": {
+        "evidence": [
+          "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/README.md",
+          "https://github.com/egohygiene/ethics/blob/cf47181b0d243ec9933844b36246e9cd32a8e6cd/ARCHITECTURE.md"
+        ],
+        "excludes": [],
+        "lifecycle": "unknown",
+        "maturity": "unknown",
+        "outputs": [
+          "versioned public evidence JSON and SHA-256 manifest",
+          "independently deployed static evidence and research site"
+        ],
+        "owns": [
+          "source-attributed AI evidence and research publication",
+          "versioned evidence schemas, bounded discovery candidates and validation/materialization",
+          "static accessible evidence explorer and quantitative views"
+        ],
+        "plane": "unknown"
+      },
+      "source_url": "https://github.com/egohygiene/ethics",
       "visibility": "public"
     },
     {

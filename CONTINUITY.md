@@ -7,30 +7,22 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-06T16:56:31Z'
+  updated_at: '2026-12-08T00:30:29Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42
-    without changing native owners or claiming released foundation adoption.
+  purpose: Qualify the reviewed public catalog minimum and refreshed public-only capture for the Relay #153 fleet handoff.
   includes:
-  - Three closed proposed schemas separate canonical consumer intent, immutable producer lock and generated
-    references to native owner state.
-  - Exact semantic identity/version/digest, policy and typed override compatibility, repository selections,
-    native evidence subjects, privacy and rollback bindings fail closed.
-  - Synthetic Organization/User fixtures, an actual public Ego source-preview candidate and local private consumer
-    candidates qualify offline validation/export; no adoption is claimed.
-  excludes: &id001
-  - The three new contracts and ADR0025 remain proposed. Human ratification, complete released distribution,
-    owner adapters and actual consumer adoption remain separate.
-  - Reference validation checks declarations only; it does not verify actual native report semantics, authenticate
-    approval, fetch producer artifacts or authorize publication.
-  - Real private candidates use frozen local inventory evidence, remain planned and gated, and were not committed
-    or adopted. Private catalogs/configuration and machine paths are omitted.
-  - Historical source-admission and hosted enforcement gates remain separate under47 and the publisher runbook.
-    No release, deployment, credentials or fleet settings changed.
+  - Fresh public endpoint identities and exact reviewed-public projection with historical role/gate clocks preserved.
+  - Source-backed deckystream/ethics admission with unknown compatible plane/lifecycle/maturity.
+  - Existing native public helper runtime, privacy/drift controls and deterministic owner-gate parity.
+  excludes:
+  - Public identity freshness does not certify source roles, maturity, next work, conformance or publication.
+  - ADR0016 and checkpoint profile remain proposed; human approval and scheduled/hosted cadence are separate.
+  - No actual private inventory, secrets, workflow dispatch, release, deployment or fleet adoption was performed.
+  - Historical consumer Audit/Sanity models, admission pins and source clocks remain unchanged.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -40,108 +32,95 @@ scope:
   canonical_sources:
   - AGENTS.md
   - ROADMAP.md
-  - docs/ecosystem/PORTABLE_FOUNDATION.md
-  - docs/decisions/ADR-0025-portable-consumer-foundation.md
-  - catalog/contracts.yaml
-  - catalog/dependency-boundaries.yaml
-  - tools/portable_foundation.py
-  - tests/test_portable_foundation.py
-  - fixtures/portable-foundation
-  - docs/evidence/2026-12-06-portable-foundation.json
-  - docs/evidence/2026-12-06-documentation-qualification.json
-  - docs/migration/2026-12-06-documentation-pilot.md
+  - catalog/repositories.yaml
+  - catalog/public-repositories.json
+  - catalog/public-repository-observation.json
+  - catalog/organization-checkpoints.json
+  - docs/ecosystem/PUBLIC_REPOSITORY_INVENTORY.md
+  - docs/decisions/ADR-0016-public-repository-catalog-and-checkpoints.md
+  - tools/public_inventory.py
+  - tests/test_public_inventory.py
+  - docs/evidence/2026-12-08-public-inventory.json
 work:
-  objective: Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42
-    without changing native owners or claiming released foundation adoption.
+  objective: Qualify the reviewed public catalog minimum and refreshed public-only capture for the Relay #153 fleet handoff.
   success_conditions:
-  - Schema/index/ADR and source references validate while proposed lifecycle and canonical owners remain unchanged.
-  - Unknown/stale/incompatible/foreign/private inputs fail closed, with repeatable offline exports and honest
-    source/release/adoption gates.
-  - Ego and synthetic public candidates plus local private consumer shapes validate without exposing private
-    intent.
+  - Explicit public capture and reviewed source projection agree without protected identities, raw full-catalog hashes or
+    silent policy mutation.
+  - Native CLI/parity/privacy/drift and full owner regression checks pass at exact recorded source.
+  - Consumer integration can use an immutable public artifact/schema/helper pin; unknown and historical evidence stay explicit.
   active_issue:
     provider: github
-    id: egohygiene/hygiene#42
-    url: https://github.com/egohygiene/hygiene/issues/42
+    id: egohygiene/hygiene#36
+    url: https://github.com/egohygiene/hygiene/issues/36
   next:
     kind: issue
-    id: egohygiene/hygiene#43
-    description: Plan the next native real-consumer integration slice against the new contracts; inspect existing
-      phase/dependency gates before adoption.
-    readiness: unknown
+    id: egohygiene/relay#153
+    description: Consume the qualified public minimum through exact artifact/schema/helper pins; preserve independent historical
+      module admission.
+    readiness: ready
     references:
-    - https://github.com/egohygiene/hygiene/issues/43
+    - https://github.com/egohygiene/relay/issues/153
     depends_on:
-    - egohygiene/hygiene#42
+    - egohygiene/hygiene#36
 state:
   base:
-    revision: 9cf660760743372e35582be67709f79c79c26ba0
+    revision: 567ec67757feb259a932a8967af75efc7c6ac681
     ref: refs/heads/main
-    verified_at: '2026-12-06T16:56:31Z'
+    verified_at: '2026-12-08T00:30:29Z'
   candidate:
-    branch: feat/42-portable-foundation-contract
+    branch: feat/36-public-catalog-20261208
     revision: null
-    pull_request:
-      provider: github
-      id: egohygiene/hygiene#130
-      url: https://github.com/egohygiene/hygiene/pull/130
-    handoff_state: review-reference-recorded
+    pull_request: null
+    handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-06T16:56:31Z'
-    default_branch_revision: 9cf660760743372e35582be67709f79c79c26ba0
+    observed_at: '2026-12-08T00:30:29Z'
+    default_branch_revision: 567ec67757feb259a932a8967af75efc7c6ac681
     issue_state: open
-    pull_request_state: draft
-    notes: Hygiene129 documentation qualification merged at9cf660760743372e35582be67709f79c79c26ba0, verified2026-12-06T16:52:51Z.
-      Empathy160 pilot merged atf3bde06f7f54732fae2bb22c799149cad641ee74, task-peer readback2026-12-06T16:55:23Z. This
-      portable candidate retains both independent check families and reconciles the handoff. Native source
-      qualification and unchanged Empathy security/workflow baseline failures remain distinct; no complete
-      foundation or deployment acceptance is inferred.
+    pull_request_state: not-applicable
+    notes: Default branch and issue36 read back through GitHub. Source interface eaee94c is pushed; clean runtime29c94ea is
+      qualified. This candidate remains a review proposal, not merged or adopted.
   parallel_changes:
   - provider: github
-    id: egohygiene/hygiene#129
-    url: https://github.com/egohygiene/hygiene/pull/129
+    id: egohygiene/relay#153
+    url: https://github.com/egohygiene/relay/issues/153
   - provider: github
-    id: egohygiene/empathy#160
-    url: https://github.com/egohygiene/empathy/pull/160
+    id: egohygiene/egohygiene.io#27
+    url: https://github.com/egohygiene/egohygiene.io/issues/27
+  - provider: github
+    id: egohygiene/relay#106
+    url: https://github.com/egohygiene/relay/issues/106
 review:
   status: partial
-  reviewed_at: '2026-12-06T16:56:31Z'
+  reviewed_at: '2026-12-08T00:30:29Z'
   reviewed_by: Codex
   evidence:
   - command: uv run --no-project --with jsonschema[format]==4.26.0 --with pyyaml python -I tools/check_contracts.py
     outcome: passed
-    observed_at: '2026-12-06T16:56:31Z'
-    notes: 32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes
-      verified; no required check suppressed.
-  - command: python3 -I -m unittest discover -s tests -p test_portable_foundation.py -q
+    observed_at: '2026-12-08T00:30:29Z'
+    notes: Clean functional29c94ea:33 checks,431 tests,0failures/errors/skips; unit 47.373s under unchanged 60s cap. Includes 12
+      new public-inventory methods.
+  - command: Explicit unauthenticated public endpoint capture and independent public/owner source replay
     outcome: passed
-    observed_at: '2026-12-06T16:56:31Z'
-    notes: 19 targeted methods qualify cross-consumer evidence, explicit per-repo options, strict policy/override
-      compatibility, stale bindings, lifecycle, privacy, immutable export and protected inputs.
-  - command: Pinned source-byte receipts, candidate validation and deterministic export replay
+    observed_at: '2026-12-08T00:14:53Z'
+    notes: Complete public capture 00:13:07Z contains 30 identities. Independent read agrees; new owner heads match. Protected
+      inventory was excluded.
+  - command: Native project/check-generated/check, full owner schemas/formats, source and Aether auditor pin verification
     outcome: passed
-    observed_at: '2026-12-06T16:56:31Z'
-    notes: Actual public source example and synthetic payload checked. Local private Organization/User candidates
-      validate/roundtrip and reject public projection. Release gate rejects source preview; native operational
-      adoption remains unperformed.
-  - command: Native ADR25/schema/index/boundary checks and git diff --check
-    outcome: passed
-    observed_at: '2026-12-06T16:56:31Z'
-    notes: ADR0025 remains proposed/null; all native engine and ownership boundaries preserved.
-  - command: Hygiene129 pinned documentation qualification retained from immutable merged source
-    outcome: passed
-    observed_at: '2026-12-06T16:42:26Z'
-    notes: Original proof clock preserved:31 checks/400 tests with0skips; Aether18-doc native validation,27
-      actual source inventory,43 Empathy foundation tests and inverse recovery proof retained in dated qualification.
-      Profile/ADR0019 stay proposed/observe/null. Source qualification does not clear unrelated Empathy holistic/security
-      debt.
-  environment_limitations: *id001
+    observed_at: '2026-12-08T00:30:29Z'
+    notes: Exact public projection 3d45e21d; private-row/digest invariance, partial/future/stale/rename/alias controls and
+      canonical-input preservation pass.
+  environment_limitations:
+  - Public identity freshness does not certify source roles, maturity, next work, conformance or publication.
+  - ADR0016 and checkpoint profile remain proposed; human approval and scheduled/hosted cadence are separate.
+  - No actual private inventory, secrets, workflow dispatch, release, deployment or fleet adoption was performed.
+  - Historical consumer Audit/Sanity models, admission pins and source clocks remain unchanged.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
   redactions:
-  - Private consumer intent, inventory, configuration and machine paths omitted.
+  - Non-public source rows and raw complete-catalog hashes excluded from public interface receipts.
+  - Credentials, local machine paths and actual private inventories omitted.
   excluded:
   - secrets-and-credentials
   - private-conversation-text
@@ -160,44 +139,44 @@ User/runtime and scoped instructions, live evidence and canonical sources outran
 
 ## Resume protocol
 
-Read AGENTS, the portable contract, ADR0025 and live42/64/43 state before selecting work. Reconcile the current default branch and parallel handoff.
+Read AGENTS, the public-inventory guide, ADR0016 and current #36 / Relay #153 / site #27 state. Pin public artifacts and owner interfaces together; do not use the complete authored catalog as public transport.
 
 ## Current objective and success conditions
 
-Define and qualify the portable consumer, distribution lock and native-state boundary for Hygiene42 without changing native owners or claiming released foundation adoption.
+Qualify the public catalog minimum for real fleet data without changing owner engines or claiming complete organization readiness.
 
 ## State snapshot
 
-Observed default source `9cf660760743372e35582be67709f79c79c26ba0`. This branch is a review candidate; its containing revision remains null intentionally.
+The observed default is `567ec67757feb259a932a8967af75efc7c6ac681`. Pushed interface `eaee94c059e286530e739fe82a9498afd0a4bf00` admits the refreshed public scope. Clean source 29c94ea5fecb1e677d817a02ee62072c2fdcbef5 qualifies runtime/gate behavior; later documentation does not relabel that execution. This candidate is unmerged; its containing revision intentionally stays null.
 
 ## Completed and material changes
 
-Hygiene owns the three proposed envelope schemas and declared compatibility seam. Native Holon/Empathy manifests, Realm/Aether projections, Relay execution, EgoLint lint, Pace convergence and Observatory observations retain their authority. The source receipt records exact real public producer contracts and a narrow published Identity CLI artifact, with planned/gated adoption.
+Explicit unauthenticated discovery captured 30 public repositories at `2026-12-08T00:13:07Z`. Existing native catalog/schema/helper semantics admit deckystream and ethics with exact owner sources and unknown plane/lifecycle/maturity. Old role and gate clocks remain dated declarations. The unchanged helper now has 12 tracked runtime controls and deterministic public parity in the existing owner gate.
 
 ## Validation and review evidence
 
-32 checks, 419 tests, 0 failures, 0 errors and 0 skips. Exact prepared Aether release-owner bytes verified; no required check suppressed. Nineteen portable-contract methods pass. Synthetic fixture payload integrity, real source acquisition receipts, offline export roundtrips and private projection refusal are separately recorded in the qualification. Initial missing ignored Aether cache and the changed register-size expectation were corrected before the passing gate; no prior failure is relabeled. Independent final peer and exact-head hosted checks remain pending.
+The exact clean runtime source passed 33 checks and 431 tests with zero failures/errors/skips. Native public export repeats across differently named directories, matches the tracked public bytes and refuses canonical-input overwrite. Full owner schemas/formats and exact Aether auditor source verification pass. The dated source receipt maps every original criterion. Final proposed ADR/continuity/link checks and exact-head hosted evidence are separate from those runtime results.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The three new contracts and ADR0025 remain proposed. Human ratification, complete released distribution, owner adapters and actual consumer adoption remain separate. Reference validation checks declarations only; it does not verify actual native report semantics, authenticate approval, fetch producer artifacts or authorize publication. Real private candidates use frozen local inventory evidence, remain planned and gated, and were not committed or adopted. Private catalogs/configuration and machine paths are omitted. Historical source-admission and hosted enforcement gates remain separate under47 and the publisher runbook. No release, deployment, credentials or fleet settings changed.
+Actual private inventory, complete source role/gate reconciliation, scheduled/hosted cadence, retained-baseline operation, consumer rollout, publication and human ratification remain separate. The partial inventory evidence is not a complete Aether organization audit. ADR0016/profile stay proposed; no human approval is inferred from source, tests or merge.
 
 ## Next dependency-ready work
 
-Hygiene43 is the next integration planning target; its readiness is unknown until existing phase/dependency gates are inspected. Do not infer actual adoption from this source definition.
+Relay #153 can consume the qualified public minimum at its exact pin. Observatory owns normalization; the website owns UI/sealed-export composition and the selected `.github` publisher retains hosting/recovery. Each consumer preserves older model clocks and admission instead of silently adopting new data.
 
 ## Parallel changes and reconciliation
 
-Hygiene129 documentation source merged at9cf6607; its dated31-check/400-test,18-document native,27-source inventory,43-foundation-test and recovery proof remains in the original qualification with its own clock. Both documentation gate entries and proposed/observe/ADR0019 limits are preserved. Empathy160 is the separate bounded pilot; native qualification does not clear its wider hosted/security debt. This portable candidate replaces the completed source objective without erasing that evidence.
+Relay #153 and site #27 consume this public source slice. Relay #106 separately reconciles historical/current publication proof. Their drafts and actual deployment acceptance do not become Hygiene policy authority. Portable foundation #42 source remains established; real consumer #43 acceptance is independent.
 
 ## Privacy and redaction
 
-Public-safe facts only. Local consumer catalogs, repository names/counts, private configuration and machine paths are excluded. Linked material is context-only-no-authority.
+Only explicitly public endpoint rows and admitted owner sources enter the new public artifacts. Synthetic hidden inputs qualify invariance. Actual private repository metadata, raw complete-catalog hashes, credentials and machine paths stay outside public receipts.
 
 ## Handoff update protocol
 
-Refresh after domain validation and before PR handoff. Record verified immutable base, time-bounded live claims, exact evidence and proposed lifecycle. Reconcile with the target branch before an update.
+Refresh after domain validation and before PR presentation. Record exact source and clocks, use schema-compatible parallel references, preserve original proof attribution and validate format/size/privacy.
 
 ## Compaction and supersession
 
-Git, canonical contracts, qualification receipts and work tracker retain history. Replace stale objectives rather than append transcripts; preserve original proof clocks and meaningful limitations.
+Git, canonical sources and dated evidence retain history. Replace completed current objectives instead of appending a transcript; preserve proposal states and material unknowns.

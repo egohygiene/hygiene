@@ -15,6 +15,13 @@ See [the inventory/checkpoint guide](../docs/ecosystem/PUBLIC_REPOSITORY_INVENTO
 for public schemas, freshness/drift commands, the proposed weekly/event policy,
 the pinned Aether audit composition and consumer ownership.
 
+The current public projection binds the explicit `2026-12-08T00:13:07Z`
+30-row capture. Native projection/parity/drift and the visibility-first runtime
+controls are qualified in [the dated receipt](../docs/evidence/2026-12-08-public-inventory.json).
+New `deckystream` and `ethics` identity admission preserves unknown architectural
+classification and exact owner source/gate references. The count describes
+only that public endpoint capture; no protected inventory is implied.
+
 Do not use the complete-catalog renderer or context tool as a public inventory
 adapter. Public consumers pin the explicit public projection, schema and helper
 together. Runtime/hosted acceptance remains separate from source authoring.

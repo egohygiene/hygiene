@@ -206,9 +206,11 @@ schemas, compatibility, dependency rules, and privacy boundaries; it neither
 renders nor publishes a site. A declaring repository owns its facts and source
 evidence, while the named publication repository retains final route
 composition, hosting, credentials, deployment, rollback, and publication
-authority. `egohygiene/website` remains the current catalog identity for the
-renamed `egohygiene.io` site; this proposed relationship does not perform the
-separate catalog reconciliation.
+authority. `egohygiene/egohygiene.io` is the canonical catalog identity; `website`
+is its explicitly declared historical alias in the
+[public inventory contract](PUBLIC_REPOSITORY_INVENTORY.md). Immutable older
+sources keep their original identity spelling. Catalog reconciliation does not
+grant a new publication operation or move hosting authority.
 
 Relay may implement reusable validation, redirect, rendering, and publication
 mechanics without acquiring site authority. Renderflow owns versioned magazine

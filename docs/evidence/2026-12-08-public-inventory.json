@@ -1,0 +1,201 @@
+{
+  "adr": {
+    "approval": null,
+    "operation": "update-evidence",
+    "reference": "egohygiene/hygiene#ADR-0016",
+    "status": "proposed"
+  },
+  "checks": {
+    "handoff": {
+      "ADR0016_native_and_full_schema": "passed; proposed/null and seven sections preserved",
+      "changed_markdown_local_links": 46,
+      "continuity_bytes": 9690,
+      "continuity_lines": 182,
+      "git_diff_check": "passed",
+      "invalid_clock_and_URI_controls": "rejected",
+      "qualification": "Documentation-only handoff after clean runtime29c94ea; no runtime proof reattributed to later prose.",
+      "strict_continuity_schema_sha256": "a725e004fe0db2bf96a968c6e3f300d37ecf8b00b9a0923be5c5f4c529655916",
+      "strict_formats": "passed"
+    },
+    "native_regression_gate": {
+      "check_ids": [
+        "unit-tests",
+        "documentation-profile",
+        "documentation-fixtures",
+        "portable-foundation-fixtures",
+        "helpful-content-profile",
+        "helpful-content-fixtures",
+        "organization-roadmap",
+        "organization-roadmap-generated",
+        "catalog",
+        "public-inventory-generated",
+        "catalog-generated",
+        "context-policy",
+        "continuity-profile",
+        "continuity-repository",
+        "web-profile",
+        "web-fixtures",
+        "boundary-register",
+        "boundary-generated",
+        "boundary-scan",
+        "intelligence-fixture",
+        "presentation-profile",
+        "presentation-minimal",
+        "presentation-rich",
+        "surface-registry",
+        "surface-fixtures",
+        "adr-fixture",
+        "adr-lineage-fixtures",
+        "adr-policy-reference",
+        "release-profile",
+        "release-declaration",
+        "adr-review-patch",
+        "context-generated-sanctuary",
+        "context-generated-contract"
+      ],
+      "checks": 33,
+      "command": "uv run --no-project --with 'jsonschema[format]==4.26.0' --with pyyaml python -I tools/check_contracts.py",
+      "complete": true,
+      "status": "passed",
+      "unit_deadline_seconds": 60,
+      "unit_seconds": 47.373,
+      "unit_tests": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 431,
+        "skipped": 0,
+        "unexpected_successes": 0
+      }
+    },
+    "owner_schemas": "Full Draft202012Validator with jsonschema format extras: canonical catalog, public catalog and public discovery positive shapes passed.",
+    "public_cli_parity": "project/check-generated/check all executed; exact30-row admitted bytes; public drift is current with empty identity/metadata deltas.",
+    "public_inventory_regressions": {
+      "command": "python3 -I -m unittest discover -s tests -p test_public_inventory.py -q",
+      "coverage": [
+        "exact projection and capture parity",
+        "malformed protected-row and digest invariance",
+        "ambiguous visibility and selected-row duplicate-key refusal",
+        "partial discovery cannot establish absence",
+        "explicit stale boundary/future observation rejection",
+        "provider-ID rename, missing identity and archive/branch drift",
+        "unadmitted source references become unknown before sensitive text validation",
+        "historical website alias and collision refusal",
+        "cross-directory native CLI byte equality",
+        "canonical source overwrite refusal and bounded CLI diagnostics"
+      ],
+      "errors": 0,
+      "failures": 0,
+      "methods": 12,
+      "skips": 0
+    },
+    "source_owner_audit_contract": {
+      "path": "library/organization/specs/quality/auditor.spec.md",
+      "revision": "dc8a16851f452763ef4f7fbe4bf057d4500b1921",
+      "sha256": "f9f4d56673cefac4233fad4d53c78d1ba0726201b7e097bb78f67a721b81e62f",
+      "verified": true
+    }
+  },
+  "interpretation": {
+    "canonical_complete_catalog_raw_digest": "intentionally excluded from public evidence",
+    "inventory_status": "current at the explicit captured evaluation clock",
+    "next_gates": "Immutable owner ROADMAP source declarations; no current work-tracker, operational readiness or completion inferred.",
+    "plane_lifecycle_maturity": "Both new owners remain unknown under Hygiene vocabulary; preexisting declarations remain dated, not freshly certified.",
+    "policy_status": "organization-checkpoints and ADR0016 remain proposed; approval null"
+  },
+  "next_owning_handoff": [
+    "egohygiene/relay#153",
+    "egohygiene/egohygiene.io#27"
+  ],
+  "not_performed": [
+    "Actual private/inaccessible repository census",
+    "Human ADR/profile lifecycle ratification",
+    "Scheduled or manually dispatched remote checkpoint",
+    "Release/tag/registry/publication/deployment or recovery operation",
+    "Complete backlog/conformance/health audit",
+    "Actual fleet adoption or newer validation relabelled onto historical modules"
+  ],
+  "observed_at": "2026-12-08T00:27:06Z",
+  "original_acceptance": [
+    {
+      "criterion": "The canonical catalog accurately represents the current authorized inventory; public output reflects only the reviewed public allowlist.",
+      "evidence": "Fresh complete public endpoint and independent public capture match30 reviewed rows. Actual private discovery was excluded; no full authorized inventory claim.",
+      "status": "public-minimum-qualified"
+    },
+    {
+      "criterion": "Every repository has an owner role, architectural plane, status, and first/next gate.",
+      "evidence": "All admitted rows preserve role/gate structure and source clocks. New owner roles cite exact README/architecture/roadmap. Compatible plane/lifecycle/maturity remain unknown; no fresh maturity or strategy audit.",
+      "status": "source-declarations-with-explicit-unknowns"
+    },
+    {
+      "criterion": "Cadence and event-triggered checkpoint rules are documented.",
+      "evidence": "Existing weekly/event/on-demand profile, retention, explicit clock and failed-refresh baseline rules preserved. No scheduler or hosted cadence executed.",
+      "status": "source-implemented-proposed"
+    },
+    {
+      "criterion": "A machine-readable freshness check detects missing, extra, renamed, and stale entries.",
+      "evidence": "Existing native helper,12 regressions, actual old-to-new drift and deterministic current public report.",
+      "status": "runtime-qualified"
+    },
+    {
+      "criterion": "Private-repository handling and redaction rules are explicit.",
+      "evidence": "Visibility-first native projection, malformed hidden-row/digest invariance and bounded diagnostics. No actual private records were acquired.",
+      "status": "source-and-synthetic-negative-qualified"
+    },
+    {
+      "criterion": "The checkpoint policy consumes the reusable Aether audit contract.",
+      "evidence": "Existing approved auditor2.0.0 source/digest verified; inventory receipt is one scoped evidence input, not a completed whole-org Aether audit.",
+      "status": "exact-source-composition-qualified"
+    },
+    {
+      "criterion": "Pace and Observatory consumption paths are documented.",
+      "evidence": "Existing public artifact/schema/helper boundary retained and pin published. Actual Relay153/site27 source integration is the next owning work; no fleet adoption inferred.",
+      "status": "owner-interface-qualified; consumer-handoff-separate"
+    },
+    {
+      "criterion": "A new-repository checklist prevents future catalog drift.",
+      "evidence": "Existing profile checklist retained; two actual public additions follow exact provider-ID/source and unknown-state rules. Future discovery cannot silently mutate intent.",
+      "status": "source-implemented; execution-not-inferred"
+    }
+  ],
+  "public_capture": {
+    "archive_or_default_branch_changes": [],
+    "authentication": "none",
+    "complete_public_pages": 1,
+    "endpoint": "https://api.github.com/orgs/egohygiene/repos?type=public&per_page=100",
+    "independent_capture": "Separate unauthenticated public endpoint at00:14:52\u201353Z exactly matched admitted IDs/names/branches/archive flags; independent owner heads match.",
+    "missing_or_renamed_public": [],
+    "new_public_identities": [
+      {
+        "full_name": "egohygiene/deckystream",
+        "owner_source_revision": "aaa8eec4f3b75202fb82e6e2ab8f9fbcb2405c2f",
+        "repository_id": 1467389697
+      },
+      {
+        "full_name": "egohygiene/ethics",
+        "owner_source_revision": "cf47181b0d243ec9933844b36246e9cd32a8e6cd",
+        "repository_id": 1459424887
+      }
+    ],
+    "observed_at": "2026-12-08T00:13:07Z",
+    "public_repositories": 30
+  },
+  "scope": "Actual public-only inventory capture and bounded offline native qualification; no private census, policy ratification, cadence execution, publication or fleet adoption.",
+  "source": {
+    "base_revision": "567ec67757feb259a932a8967af75efc7c6ac681",
+    "interface_revision": "eaee94c059e286530e739fe82a9498afd0a4bf00",
+    "runtime_qualified_revision": "29c94ea5fecb1e677d817a02ee62072c2fdcbef5",
+    "runtime_source_dirty": false,
+    "sha256": {
+      "catalog/organization-checkpoints.json": "8791322055196036daaeb734c481eb89b444ff4b15510ccfb167caa53cb2defd",
+      "catalog/public-repositories.json": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+      "catalog/public-repository-observation.json": "2307ff9261c7fe861bc55409ed5bf497067212a37d4b63e7fb70423771090fa7",
+      "schemas/repository-public-catalog.v1.schema.json": "eeb88b6a99de987500b946bd71c987e1fb7d0bd7350f466885c11ac7603c96d8",
+      "schemas/repository-public-discovery.v1.schema.json": "1d2146af5c5650390835380a25d4459cb85b38b42a83d34fd2ea6c526bd025f3",
+      "schemas/repository-public-drift.v1.schema.json": "b759c9122121dc139129d1c1ab8f669f434ca28e4566006a289830c86d80c564",
+      "tests/test_public_inventory.py": "73c1e031ddb390e985cdb99d3e042fa983b9edbafd9250ebd770141cb4688b3e",
+      "tools/check_contracts.py": "482b75f09e29171edaca2dd6d2aeec38ff5775900fd339d2a1190c10595ef2c0",
+      "tools/public_inventory.py": "fd3bb2099f2b9040502f19a8e582e4c4100653bd6cf2ea640cc36338dcfc4273"
+    }
+  }
+}
