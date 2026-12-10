@@ -1,5 +1,23 @@
 # Hygiene repository site
 
+## Current source preparation — 2026-12-10
+
+All configured Relay calls and `site.json` now select actual immutable
+`05bf31cc932213143fbaa8ba000c78832e8c479d`. The existing sole publisher, custom
+origin, complete regression/ADR admission, transport, route preservation and
+recovery gates remain. It additionally selects valid canonical Roadmap and
+organization return links. Source configuration is not a hosted or live receipt.
+The unresolved ADR-0001 authority still blocks that publisher under #47.
+
+The separate [native source checkpoint](../docs/intelligence/native-adoption.md)
+implements manual read-only ordinary dashboard/snapshot artifacts, with explicit
+partial/uncollected domains and approved-pack absence. It does not bypass the
+existing publisher or grant ADR approval. Its local native proof excludes
+Dependencies until the separately reviewed exact historical owner-link admission
+repair; the existing publisher's prior dependency selection is unchanged.
+The older selection/disposition paragraphs below are dated history.
+
+
 The selected origin is **https://hygiene.egohygiene.io**, mounted at `/`.
 The maintainer selected repository subdomains (`<repo>.egohygiene.io`) and
 configured Hygiene's GitHub Pages source as GitHub Actions. The reviewed

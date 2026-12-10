@@ -1,0 +1,107 @@
+{
+  "capture_receipt_sha256": "4af322f24e584a8c70dcdcbeec4a7d7d0c035f41d2ad12a4ffd61b98064bbd21",
+  "configuration": {
+    "candidate_revision": null,
+    "delivery": "ordinary-artifacts-only",
+    "event": "workflow_dispatch-only-public-canonical-main",
+    "first_seed": "expected-baseline=none; Compare stays unavailable",
+    "pages_write": false,
+    "workflow": ".github/workflows/intelligence-cohort.yml",
+    "workflow_sha256": "42d3520577244c865dcbdc4e4522fa23505b00b13a8b10608138e792a8eee20c"
+  },
+  "coverage": {
+    "checks": {
+      "collection": "partial",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:08Z",
+      "reason": "filtered"
+    },
+    "decisions": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "deployments": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "git": {
+      "collection": "partial",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:09Z",
+      "reason": "truncated"
+    },
+    "history": {
+      "collection": "partial",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:09Z",
+      "reason": "incomplete"
+    },
+    "issues": {
+      "collection": "partial",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:06Z",
+      "reason": "incomplete"
+    },
+    "pull_requests": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:08Z",
+      "reason": "complete"
+    },
+    "releases": {
+      "collection": "observed_empty",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:08Z",
+      "reason": "complete"
+    },
+    "roadmap": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-12-10T05:07:09Z",
+      "reason": "complete"
+    }
+  },
+  "native_bundle": {
+    "browser_and_live": "not-run",
+    "bundle_digest": "sha256:8f16b389c3625eccf4ec696320ab60dbcd0c99a2dd339ff50b4af828efb83601",
+    "executed_steps": 8,
+    "html_documents": 18,
+    "identity_pack": "unavailable-no-same-subject-approved-manifest-model",
+    "local_files": 33,
+    "mandatory_routes": 18,
+    "manifest_sha256": "9127517dec3cb04e399174333c5732b5e44caec154f57e903307a016eb18df8f",
+    "static_contextual_organization_returns": 18,
+    "validation": "passed-existing-composite-Bash-and-final-native-validator"
+  },
+  "native_receipt_sha256": "c194dce07d0ce58a1003710a2bf691884f7e969814617e1adbab13d96393e24a",
+  "observed_at": "2026-12-10T05:07:09Z",
+  "provider": {
+    "has_pages": true,
+    "pages": {
+      "build_type": "workflow",
+      "cname": "hygiene.egohygiene.io",
+      "html_url": "http://hygiene.egohygiene.io/",
+      "https_enforced": false,
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "status": null
+    }
+  },
+  "public_admission": "unauthenticated-before-and-after",
+  "relay_source": "05bf31cc932213143fbaa8ba000c78832e8c479d",
+  "remaining": [
+    "Actual provider capture/site/seed artifacts and source-matched run receipts",
+    "Reviewed delivery intent and existing Pages configuration/publication/recovery gates",
+    "Genuine approved same-subject identity pack",
+    "Source repair and full capability/fleet acceptance where applicable"
+  ],
+  "repository": "egohygiene/hygiene",
+  "represented_base": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+  "scope": "Local actual public-source/native qualification and source configuration only; no provider artifact IDs, Pages deployment, approved pack or completed fleet adoption."
+}
