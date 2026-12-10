@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-10T05:22:58.610229+00:00'
+  updated_at: '2026-12-10T05:28:34.625865+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -74,18 +74,22 @@ state:
     verified_at: '2026-12-10T05:19:04.178779+00:00'
   candidate:
     branch: feat/native-intelligence-adoption-20261210
-    revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    revision: e90258a8d1756a3bed69bc9764004fb1606d1b32
+    pull_request:
+      provider: github
+      id: egohygiene/hygiene#132
+      url: https://github.com/egohygiene/hygiene/pull/132
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-10T05:19:04.178779+00:00'
+    observed_at: '2026-12-10T05:28:34.625865+00:00'
     default_branch_revision: ff4abbb19da40e73aeb0a83a9b0b904ef6faabed
     issue_state: open
-    pull_request_state: not-applicable
-    notes: Actual public repository/default branch, workflow/Pages metadata and relevant owner issues were refreshed.
-      No PR exists for this candidate. Local native evidence represents the recorded base, not an invented later
-      merged revision; no provider artifact or publication is claimed.
+    pull_request_state: draft
+    notes: Actual draftPR132 is open at provider heade90258a8d1756a3bed69bc9764004fb1606d1b32; main remainsff4abbb19da40e73aeb0a83a9b0b904ef6faabed.
+      Candidate revision binds that functional source commit, not this containing documentation successor. Actual
+      local native receipts still represent the earlier exact base and original capture clocks. No hosted capture/seed/site/deployment
+      is claimed.
   parallel_changes:
   - provider: github
     id: egohygiene/pace#31
@@ -95,7 +99,7 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-10T05:22:58.610229+00:00'
+  reviewed_at: '2026-12-10T05:28:34.625865+00:00'
   reviewed_by: Codex
   evidence:
   - command: Actual bounded public GitHub Sources capture and exact native composition
@@ -156,7 +160,7 @@ Deliver the manual read-only source/seed workflow and a locally native-qualified
 
 ## State snapshot
 
-Fresh public mainff4abbb remains the source base. New consumer branch has no provider PR or containing self revision. Actual local proof uses that exact base at2026-12-10T05:07:09Z; the candidate workflow's hosted execution remains unproven.
+Fresh public mainff4abbb remains the source base. Actual draft PR132 is open at recorded functional sourcee90258a; this documentation-only successor has no containing self revision. Actual local proof uses that exact base at2026-12-10T05:07:09Z; the candidate workflow's hosted execution remains unproven.
 
 ## Completed and material changes
 
