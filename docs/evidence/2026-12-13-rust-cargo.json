@@ -69,7 +69,13 @@
     "source_unchanged": true,
     "stderr": "error: the lock file <temporary-workspace>/Cargo.lock needs to be updated but --locked was passed to prevent this\nIf you want to try to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.",
     "expected_handoff_code": "CARGO_LOCK_STALE",
-    "boundary": "Actual Cargo failure, not a new-policy EgoLint report; no build or unlocked retry."
+    "boundary": "Actual Cargo failure, not a new-policy EgoLint report; no build or unlocked retry.",
+    "observed_at": "2026-12-13T00:23:35Z",
+    "materialized_file_sha256": {
+      "Cargo.lock": "2816f3876e9e7f29f7e9f25c43caf875267af8c98dab3a2fc69a3a2fc4055995",
+      "Cargo.toml": "ccbfbf67be20c8f0f2e79463eedf9639cdecbdebb842b8bf6d74d3ad9a23c34e",
+      "src/lib.rs": "02eed4f45f614b7ae4c257749b47209e275c3e4ed9858859ad7cac86ecc01297"
+    }
   },
   "kind": "rust-cargo-source-qualification"
 }
