@@ -102,7 +102,7 @@ They are observations of source, not claims of published owner releases.
 | Empathy `foundation/catalog.json`: existing `language-rust` and repository-owned `rust-manifest` | Extend the existing profile with this exact version/pin after review. Preserve authored manifests and nested layouts; do not add a competing profile. |
 | EgoLint `src/cargo_projects.rs`, Cargo Machete and rust-semver | Reuse its bounded selector, member/path/inheritance and exception mechanisms. Add applicability/manifest-lock-toolchain diagnostics to existing native reports after selecting this policy; do not copy selection or scanners into Hygiene. |
 | Realm `catalog/capabilities.json` `rust-toolchain`, `profiles/rust.profile.json` | Verify admitted project declarations against available capability/host selections, keep independent CLI pins, and report incompatible/unavailable project compilers. Native project-toolchain proof remains downstream. |
-| Relay existing Rust CI/workflow orchestration | Invoke eligible native checks and preserve exact source/toolchain/lock/command/outcome references. Never define Cargo rules, auto-update locks or convert provider failure to a clean report. |
+| Relay existing native runtime preparation and CI orchestration | Invoke eligible native checks and preserve exact source/toolchain/lock/command/outcome references. Never define Cargo rules, auto-update locks or convert provider failure to a clean report. |
 
 EgoLint's actual selector at the pinned revision already handles root/nested
 projects, virtual members/exclusions, explicit workspace paths, local path
@@ -112,6 +112,12 @@ adapter does **not** run Cargo metadata or builds. Its heuristic findings cannot
 prove lock freshness or MSRV. This proposal does not extend that parser in Hygiene.
 The remaining declaration/lock/toolchain checks are an owner implementation gap;
 no current native `rust-cargo` report or successful execution is invented.
+
+Relay's existing [architecture-validation preparation](https://github.com/egohygiene/relay/blob/936927924b2288b39e9fca9a6c9e9068775e02bb/docs/repository-architecture-validation.md#prepare-the-trusted-runtime)
+already separates acquisition from a pinned, frozen/offline EgoLint runtime build
+and verifies artifact digests. That selects the validator's build toolchain and
+lock, not the consumer project's compiler. Extend existing orchestration only
+after compatible native checks exist; no dedicated Rust workflow is assumed.
 
 The compatibility [fixtures](../../fixtures/rust-cargo/cases.json) give precise
 expected handoff messages: `CARGO_MANIFEST_MISSING`, `CARGO_LOCK_STALE`,

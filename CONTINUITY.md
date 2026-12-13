@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:25:56Z'
+  updated_at: '2026-12-13T00:28:18Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -75,19 +75,19 @@ state:
     verified_at: '2026-12-13T00:25:56Z'
   candidate:
     branch: codex/hygiene-cargo-133-20261213
-    revision: 2f4901ac9e083e4c18961b45f15b787f1c9df2e9
+    revision: 5a2c90caf1fc5b9dfae980ac6541cc6877a76d7a
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T00:25:56Z'
+    observed_at: '2026-12-13T00:28:18Z'
     default_branch_revision: aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad
     issue_state: open
     pull_request_state: not-applicable
-    notes: Actual origin/main aec67dc fetched locally after merged PR135; the provider main was independently
-      re-read before integration. Issue133 remains open at the earlier direct observation. This local candidate
-      has no provider PR. Candidate revision records the prior Cargo functional commit2f4901a; the branch integrates
-      the newer main without relabeling native source receipts. Root owns provider actions.
+    notes: Provider main aec67dc and issue133 open were re-read immediately before this checkpoint. This local
+      Cargo candidate has no provider PR. Candidate revision binds the prior integrated source5a2c90c; Cargo
+      functional2f4901a remains an ancestor. The containing documentation successor needs no self reference.
+      PR135 native source receipts retain original subjects and clocks. Root owns provider actions.
   parallel_changes:
   - provider: github
     id: egohygiene/hygiene#47
@@ -97,14 +97,15 @@ state:
     url: https://github.com/egohygiene/pace/issues/31
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:23:35Z'
+  reviewed_at: '2026-12-13T00:28:18Z'
   reviewed_by: Codex
   evidence:
-  - command: python3 -I tools/check_contracts.py --report-directory .cache/cargo-contract-regression-prepared
+  - command: python3 -I tools/check_contracts.py --report-directory .cache/cargo-contract-regression-integrated
     outcome: passed
-    observed_at: '2026-12-13T00:22:04Z'
-    notes: All 33 checks pass;438 unit tests,0 skips. Initial missing-cache run failed 9 setup cases; prepared
-      only 3 exact Aether release-owner files and verified all locked SHA-256 digests before successful replay.
+    observed_at: '2026-12-13T00:27:19Z'
+    notes: Actual clean integrated source 5a2c90c passes all 33 checks and 438 unit tests with 0 skips. Initial
+      missing-cache failure remains recorded; only 3 exact locked Aether owner files were prepared. Final successor
+      changes prose/continuity only.
   - command: cargo metadata --format-version 1 --locked --offline; rustup show active-toolchain; rustc --version
       --verbose; cargo --version
     outcome: passed
@@ -119,8 +120,16 @@ review:
   - command: Inherited main PR135 native source qualification; not rerun or retimed for this Cargo candidate
     outcome: limited
     observed_at: '2026-12-13T00:15:57Z'
-    notes: Original functional c8dcb3121ab02586ee2414720dec510a9aee851c and Relay936 receipt remain canonical:8stages,18routes,33files,18returns.
-      Partial source profile and original clocks preserved; no current merged-source hosted proof.
+    notes: 'Original functional c8dcb3121ab02586ee2414720dec510a9aee851c and Relay936 receipt remain canonical:
+      8 stages, 18 routes, 33 files, 18 returns. Partial source profile and original clocks preserved; no current
+      merged-source hosted proof.'
+  - command: Pinned Aether b759 schema via Draft202012Validator with real RFC date-time/URI validators; three
+      negative controls, 12 headings, budgets, decoded ADR and local link checks
+    outcome: passed
+    observed_at: '2026-12-13T00:28:18Z'
+    notes: Exact a725e004 schema digest verified; invalid calendar date, malformed URI and extra reference
+      key rejected. Intent/exception URI checked with real format validators. Structural verification is not
+      a native conformer or approval.
   environment_limitations:
   - EgoLint already owns bounded Cargo selection; native declaration/lock/toolchain diagnostics for this proposed
     policy remain owner work.
@@ -163,7 +172,7 @@ Prepare the bounded observe-only Cargo proposal with truthful non-Rust applicabi
 
 ## State snapshot
 
-Actual main aec67dc includes merged PR135 and is integrated locally with Cargo functional 2f4901a. Issue133 was observed open; no provider PR exists for this Cargo candidate. Candidate metadata binds the prior Cargo functional commit, while base identifies the newer integrated target. No native receipt is retimed or relabeled to this merge.
+Actual main aec67dc includes merged PR135 and is integrated locally with Cargo functional 2f4901a. Issue133 was observed open; no provider PR exists for this Cargo candidate. Candidate metadata binds integrated source 5a2c90c, while base identifies the newer target and Cargo functional 2f4901a remains an ancestor. No native receipt is retimed or relabeled to this merge.
 
 ## Completed and material changes
 
@@ -171,7 +180,7 @@ Added Cargo policy/declaration schemas, source-bound Empathy/EgoLint/Realm selec
 
 ## Validation and review evidence
 
-Full Hygiene gate passes 33 checks and 438 tests with0 skips after exact 3-file Aether cache preparation; initial setup failure remains recorded. Actual EgoLint 7b4bb57 under 1.85.1 resolves 71 nodes offline/locked without source changes. Synthetic Cargo 101 control preserves its exact inputs. Strict continuity and decoded ADR checks are performed before handoff.
+Full Hygiene gate passes 33 checks and 438 tests with0 skips after exact 3-file Aether cache preparation; initial setup failure remains recorded. Actual EgoLint 7b4bb57 under 1.85.1 resolves 71 nodes offline/locked without source changes. Synthetic Cargo 101 control preserves its exact inputs. Strict pinned continuity/schema checks with real date-time/URI validation, three negative controls, decoded ADR and local links pass. This final successor changes prose/continuity only.
 
 ## Blockers, risks, unknowns, and deferred work
 
