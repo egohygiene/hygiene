@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:28:18Z'
+  updated_at: '2026-12-13T00:32:18Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -23,6 +23,7 @@ scope:
   - Strict Aether continuity schema verification and local-only review handoff.
   - Preserved merged PR135 Relay936 source upgrade and its original bounded qualification; no new hosted artifact
     or publication inference.
+  - Peer-found policy source-owner identity correction and a distinct-row duplicate-owner rejection control.
   excludes:
   - No Cargo parser/resolver/lint implementation or scanner replacement; existing native owners retain semantics.
   - No manifest, dependency, license, MSRV, workspace-layout or toolchain rewrite in consuming repositories.
@@ -62,8 +63,8 @@ work:
   next:
     kind: action
     id: review-cargo-policy-and-native-handoff
-    description: Root reviews this local proposal and opens or links exact native owner implementation work;
-      consumers select an actual reviewed policy pin only after compatible qualification.
+    description: Root reviews and updates draft PR136 with the local schema correction, then routes the exact
+      native owner implementation work. Consumers select an actual reviewed pin only after compatible qualification.
     readiness: ready
     references:
     - https://github.com/egohygiene/hygiene/issues/133
@@ -75,19 +76,22 @@ state:
     verified_at: '2026-12-13T00:25:56Z'
   candidate:
     branch: codex/hygiene-cargo-133-20261213
-    revision: 5a2c90caf1fc5b9dfae980ac6541cc6877a76d7a
-    pull_request: null
-    handoff_state: ready-for-review
+    revision: faa2acf04ed53e2d8b6111dd2ef7289959edae22
+    pull_request:
+      provider: github
+      id: egohygiene/hygiene#136
+      url: https://github.com/egohygiene/hygiene/pull/136
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-13T00:28:18Z'
+    observed_at: '2026-12-13T00:31:47Z'
     default_branch_revision: aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad
     issue_state: open
-    pull_request_state: not-applicable
-    notes: Provider main aec67dc and issue133 open were re-read immediately before this checkpoint. This local
-      Cargo candidate has no provider PR. Candidate revision binds the prior integrated source5a2c90c; Cargo
-      functional2f4901a remains an ancestor. The containing documentation successor needs no self reference.
-      PR135 native source receipts retain original subjects and clocks. Root owns provider actions.
+    pull_request_state: draft
+    notes: Actual draft PR136 was re-read open at head faa2acf with base aec67dc. This local follow-up fixes
+      a peer-reproduced policy-schema owner-identity omission before review integration. Candidate revision
+      records the earlier provider head; the containing follow-up needs no self reference. Root owns all provider
+      writes; no merge or policy approval is inferred.
   parallel_changes:
   - provider: github
     id: egohygiene/hygiene#47
@@ -97,7 +101,7 @@ state:
     url: https://github.com/egohygiene/pace/issues/31
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:28:18Z'
+  reviewed_at: '2026-12-13T00:32:18Z'
   reviewed_by: Codex
   evidence:
   - command: python3 -I tools/check_contracts.py --report-directory .cache/cargo-contract-regression-integrated
@@ -130,6 +134,13 @@ review:
     notes: Exact a725e004 schema digest verified; invalid calendar date, malformed URI and extra reference
       key rejected. Intent/exception URI checked with real format validators. Structural verification is not
       a native conformer or approval.
+  - command: python3 -I -m unittest discover -s tests -p test_rust_cargo.py -v
+    outcome: passed
+    observed_at: '2026-12-13T00:32:18Z'
+    notes: Eight focused intent/schema tests pass after adding exact-once contains constraints for Empathy/EgoLint/Realm.
+      The negative control uses three Empathy rows with distinct SHA-256 values, so object-level uniqueItems
+      alone cannot pass it. Prior33check/438test gate retains its original integrated source boundary; no new
+      full-suite claim.
   environment_limitations:
   - EgoLint already owns bounded Cargo selection; native declaration/lock/toolchain diagnostics for this proposed
     policy remain owner work.
@@ -172,15 +183,15 @@ Prepare the bounded observe-only Cargo proposal with truthful non-Rust applicabi
 
 ## State snapshot
 
-Actual main aec67dc includes merged PR135 and is integrated locally with Cargo functional 2f4901a. Issue133 was observed open; no provider PR exists for this Cargo candidate. Candidate metadata binds integrated source 5a2c90c, while base identifies the newer target and Cargo functional 2f4901a remains an ancestor. No native receipt is retimed or relabeled to this merge.
+Actual draft PR136 was observed open at head faa2acf/base aec67dc. Cargo functional 2f4901a and merged PR135 remain ancestors. A peer reproduced that distinct Empathy rows could omit required EgoLint/Realm owners; this local follow-up tightens the existing policy schema and adds the exact negative case. No native receipt, merged state or approval is inferred.
 
 ## Completed and material changes
 
-Added Cargo policy/declaration schemas, source-bound Empathy/EgoLint/Realm selections, proposed ADR-0026 and canonical indexes. Synthetic fixtures express expected diagnostics without claiming current native output. Cargo changes add no consuming Cargo file, native parser, workflow or publisher edits. Merged PR135 independently selects Relay936, restores native Dependencies and reconciles publisher owner pins; its existing receipt and source guide remain canonical.
+Added Cargo policy/declaration schemas, source-bound Empathy/EgoLint/Realm selections, proposed ADR-0026 and canonical indexes. Synthetic fixtures express expected diagnostics without claiming current native output. The policy schema now requires exactly one selection for each required native owner, even if duplicate-owner rows differ in other fields. Cargo changes add no consuming Cargo file, native parser, workflow or publisher edits. Merged PR135 independently selects Relay936, restores native Dependencies and reconciles publisher owner pins; its existing receipt and source guide remain canonical.
 
 ## Validation and review evidence
 
-Full Hygiene gate passes 33 checks and 438 tests with0 skips after exact 3-file Aether cache preparation; initial setup failure remains recorded. Actual EgoLint 7b4bb57 under 1.85.1 resolves 71 nodes offline/locked without source changes. Synthetic Cargo 101 control preserves its exact inputs. Strict pinned continuity/schema checks with real date-time/URI validation, three negative controls, decoded ADR and local links pass. This final successor changes prose/continuity only.
+Full Hygiene gate passes 33 checks and 438 tests with0 skips after exact 3-file Aether cache preparation; initial setup failure remains recorded. Actual EgoLint 7b4bb57 under 1.85.1 resolves 71 nodes offline/locked without source changes. Synthetic Cargo 101 control preserves its exact inputs. Strict pinned continuity/schema checks with real date-time/URI validation, three negative controls, decoded ADR and local links pass. The initial final successor changed prose/continuity only. A later peer-found owner-identity omission is corrected by exact-once schema constraints and an eight-test focused pass; the earlier full gate is not relabeled to this follow-up.
 
 ## Blockers, risks, unknowns, and deferred work
 
@@ -188,7 +199,7 @@ Compatible native declaration/lock/toolchain checks remain owner implementation 
 
 ## Next dependency-ready work
 
-Root reviews this proposed contract and routes the exact remaining checks through Empathy/EgoLint/Realm/Relay. Consumers later select the actual reviewed policy commit/digest and compatible owner versions; retain prior pins and authored source for rollback.
+Root reviews the local schema correction and updates draft PR136, then routes the exact remaining checks through Empathy/EgoLint/Realm/Relay. Consumers later select the actual reviewed policy commit/digest and compatible owner versions; retain prior pins and authored source for rollback.
 
 ## Parallel changes and reconciliation
 

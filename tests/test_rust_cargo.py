@@ -35,6 +35,17 @@ class RustCargoIntentTests(unittest.TestCase):
             altered[key] = value
             self.assertTrue(list(validator.iter_errors(altered)))
 
+    def test_policy_requires_each_owner_once_even_when_rows_are_distinct(self):
+        schema = json.loads((ROOT / "schemas/repository-rust-cargo-policy.v1.schema.json").read_text())
+        validator = Draft202012Validator(schema)
+        policy = json.loads((ROOT / "catalog/repository-rust-cargo-policy.json").read_text())
+        empathy = policy["owner_source_selections"][0]
+        policy["owner_source_selections"] = [copy.deepcopy(empathy) for _ in range(3)]
+        for index, selection in enumerate(policy["owner_source_selections"]):
+            selection["sha256"] = str(index) * 64
+        self.assertEqual(len({item["sha256"] for item in policy["owner_source_selections"]}), 3)
+        self.assertTrue(list(validator.iter_errors(policy)))
+
     def test_prohibited_application_lock_exception(self):
         source = json.loads((FIXTURES / "library-exception.valid.json").read_text())
         source["workspaces"][0]["kind"] = "application"

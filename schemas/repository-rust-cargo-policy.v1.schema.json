@@ -129,6 +129,38 @@
       "minItems": 3,
       "maxItems": 3,
       "uniqueItems": true,
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/empathy" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/egolint" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/realm" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ],
       "items": {
         "type": "object",
         "additionalProperties": false,
