@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "version",
+    "status",
+    "approval",
+    "enforcement",
+    "owner",
+    "updated",
+    "declaration_contract",
+    "existing_profile",
+    "canonical_document",
+    "applicability",
+    "rules",
+    "approved_exceptions",
+    "owner_source_selections",
+    "activation_gate"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.repository-rust-cargo-policy/v1"
+    },
+    "version": {
+      "const": "1.0.0-alpha.1"
+    },
+    "status": {
+      "const": "proposed"
+    },
+    "approval": {
+      "const": null
+    },
+    "enforcement": {
+      "const": "observe"
+    },
+    "owner": {
+      "const": "egohygiene/hygiene"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "declaration_contract": {
+      "const": "egohygiene.repository-rust-cargo/v1"
+    },
+    "existing_profile": {
+      "const": "language-rust"
+    },
+    "canonical_document": {
+      "const": "docs/ecosystem/RUST_CARGO.md"
+    },
+    "applicability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trigger",
+        "not_applicable",
+        "unreviewed",
+        "inaccessible_or_unsupported"
+      ],
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "not_applicable": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "unreviewed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "inaccessible_or_unsupported": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manifest",
+        "lock",
+        "toolchain",
+        "version_authority",
+        "security_floor"
+      ],
+      "properties": {
+        "manifest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "lock": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "toolchain": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "version_authority": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "security_floor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        }
+      }
+    },
+    "approved_exceptions": {
+      "const": []
+    },
+    "owner_source_selections": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/empathy" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/egolint" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "repository": { "const": "egohygiene/realm" }
+            },
+            "required": ["repository"]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repository",
+          "revision",
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "repository": {
+            "enum": [
+              "egohygiene/empathy",
+              "egohygiene/egolint",
+              "egohygiene/realm"
+            ]
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "activation_gate": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    }
+  }
+}

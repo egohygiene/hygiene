@@ -1,0 +1,79 @@
+{
+  "synthetic": true,
+  "not_native_reports": true,
+  "cases": [
+    {
+      "id": "missing-manifest",
+      "observation": {
+        "profile": "language-rust",
+        "manifest": "Cargo.toml",
+        "state": "missing"
+      },
+      "expected": {
+        "code": "CARGO_MANIFEST_MISSING",
+        "state": "missing",
+        "path": "Cargo.toml",
+        "owner": "repository",
+        "remediation": "Restore the project-owned manifest or review the profile selection; do not scaffold dependency choices."
+      }
+    },
+    {
+      "id": "stale-lock",
+      "observation": {
+        "manifest_changed": true,
+        "locked_metadata_exit": 101,
+        "diagnostic_kind": "lockfile-needs-update"
+      },
+      "expected": {
+        "code": "CARGO_LOCK_STALE",
+        "state": "failed",
+        "path": "Cargo.lock",
+        "owner": "repository",
+        "remediation": "Review the manifest/lock difference with the declared Cargo version and commit the intended Cargo-generated lock; do not retry unlocked."
+      }
+    },
+    {
+      "id": "toolchain-mismatch",
+      "observation": {
+        "declared": "1.85.1",
+        "observed": "1.97.1",
+        "intentional_matrix_override": false
+      },
+      "expected": {
+        "code": "CARGO_TOOLCHAIN_MISMATCH",
+        "state": "failed",
+        "path": "rust-toolchain.toml",
+        "owner": "repository-and-environment",
+        "remediation": "Remove the unintended override or explicitly review and record the CI matrix selection; preserve the project declaration."
+      }
+    },
+    {
+      "id": "cache-unavailable",
+      "observation": {
+        "offline_metadata_exit": 101,
+        "diagnostic_kind": "dependency-cache-missing"
+      },
+      "expected": {
+        "code": "CARGO_RESOLUTION_UNAVAILABLE",
+        "state": "blocked",
+        "path": "Cargo.lock",
+        "owner": "environment",
+        "remediation": "Prepare the exact cache through the existing owner setup; preserve the lock and rerun the same offline locked command."
+      }
+    },
+    {
+      "id": "non-rust",
+      "observation": {
+        "owned_cargo_project": false,
+        "fixtures_only": true
+      },
+      "expected": {
+        "code": "CARGO_NOT_APPLICABLE",
+        "state": "not-applicable",
+        "path": null,
+        "owner": "repository",
+        "remediation": "Record the absence of an owned Cargo build; do not add Cargo files."
+      }
+    }
+  ]
+}

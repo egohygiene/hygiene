@@ -1,0 +1,81 @@
+{
+  "observed_at": "2026-12-13T00:19:48Z",
+  "source": {
+    "repository": "egohygiene/egolint",
+    "revision": "7b4bb57f42c27eefcb9842f46bcba025ecd38a49",
+    "clean_before_and_after": true,
+    "file_sha256": {
+      "Cargo.toml": "ce72c8abe41d1b09960753c9ae8ee58c9dab2a1be5aa5592187167ac45e86d9d",
+      "Cargo.lock": "83f23770208a8e2f32256d27ddcd9dd054b86a1d3fa7392d7cf1febdf36628b5",
+      "rust-toolchain.toml": "24e1453b4e314d5d4407c1da60e7c7eac3914e7483b5098efd436cdd5978fccd",
+      ".github/workflows/ci.yml": "a52b35ced9d0fc1795314acd9ad2c75f5939ea9a3740960a0bd6085b9ab8fa92",
+      "src/cargo_projects.rs": "b553341d8490d2a64e7e0f344627699253116fae88b8315f842828e01da54a64"
+    }
+  },
+  "commands": [
+    {
+      "command": "rustup show active-toolchain",
+      "outcome": "passed",
+      "selection": "1.85.1-x86_64-unknown-linux-gnu",
+      "selection_authority": "repository rust-toolchain.toml; local absolute path omitted"
+    },
+    {
+      "command": "rustc --version --verbose",
+      "outcome": "passed",
+      "stdout": "rustc 1.85.1 (4eb161250 2025-03-15)\nbinary: rustc\ncommit-hash: 4eb161250e340c8f48f66e2b929ef4a5bed7c181\ncommit-date: 2025-03-15\nhost: x86_64-unknown-linux-gnu\nrelease: 1.85.1\nLLVM version: 19.1.7"
+    },
+    {
+      "command": "cargo --version",
+      "outcome": "passed",
+      "stdout": "cargo 1.85.1 (d73d2caf9 2024-12-31)"
+    },
+    {
+      "command": "cargo metadata --format-version 1 --locked --offline",
+      "outcome": "passed",
+      "metadata_format_version": 1,
+      "workspace_members": [
+        {
+          "name": "egolint",
+          "version": "0.1.0-alpha.1",
+          "manifest": "Cargo.toml",
+          "edition": "2024",
+          "declared_rust_version": "1.85"
+        }
+      ],
+      "packages": 71,
+      "resolved_nodes": 71,
+      "feature_selection": "default features; no additional feature or target flags",
+      "lock_unchanged": true
+    }
+  ],
+  "execution": {
+    "platform": "linux x86_64",
+    "cache": "existing prepared dependency/toolchain cache; no install or full build",
+    "source_configuration": "no repository .cargo directory; no RUSTUP_TOOLCHAIN override",
+    "read_only_source": true
+  },
+  "limits": [
+    "Real local Cargo resolution is not a new-policy EgoLint report.",
+    "No compile, test, security scan, minimum-supported-Rust test, all-feature/all-target proof or hosted CI.",
+    "No Realm image/host toolchain admission or development CLI installation proof.",
+    "No release, rollout, deployment, human policy approval or exception approval.",
+    "Raw metadata is excluded because it contains machine-local paths; only bounded public source identities, digests and summary are retained."
+  ],
+  "synthetic_negative_control": {
+    "fixture": "fixtures/rust-cargo/stale-lock",
+    "compiler_override": "Explicit 1.85.1 for disposable synthetic fixture only",
+    "command": "cargo metadata --format-version 1 --locked --offline",
+    "exit_code": 101,
+    "source_unchanged": true,
+    "stderr": "error: the lock file <temporary-workspace>/Cargo.lock needs to be updated but --locked was passed to prevent this\nIf you want to try to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.",
+    "expected_handoff_code": "CARGO_LOCK_STALE",
+    "boundary": "Actual Cargo failure, not a new-policy EgoLint report; no build or unlocked retry.",
+    "observed_at": "2026-12-13T00:23:35Z",
+    "materialized_file_sha256": {
+      "Cargo.lock": "2816f3876e9e7f29f7e9f25c43caf875267af8c98dab3a2fc69a3a2fc4055995",
+      "Cargo.toml": "ccbfbf67be20c8f0f2e79463eedf9639cdecbdebb842b8bf6d74d3ad9a23c34e",
+      "src/lib.rs": "02eed4f45f614b7ae4c257749b47209e275c3e4ed9858859ad7cac86ecc01297"
+    }
+  },
+  "kind": "rust-cargo-source-qualification"
+}

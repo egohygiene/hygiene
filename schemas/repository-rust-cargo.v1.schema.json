@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://egohygiene.github.io/hygiene/schemas/repository-rust-cargo.v1.schema.json",
+  "$comment": "Proposed observe-only intent seam. Cargo/native owners validate actual file semantics, containment, sibling lock path, evidence authenticity and execution. Schema validity is not conformance or approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "version",
+    "subject",
+    "policy_selection",
+    "applicability",
+    "workspaces"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.repository-rust-cargo/v1"
+    },
+    "version": {
+      "const": "1.0.0-alpha.1"
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "revision"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "policy_selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "revision",
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "version": {
+          "const": "1.0.0-alpha.1"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "path": {
+          "const": "catalog/repository-rust-cargo-policy.json"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "applicability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "reason"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "applicable",
+            "not-applicable",
+            "unknown",
+            "blocked"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+        }
+      }
+    },
+    "workspaces": {
+      "type": "array",
+      "maxItems": 32,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "manifest",
+          "kind",
+          "lockfile",
+          "lock_policy",
+          "exception",
+          "toolchain"
+        ],
+        "properties": {
+          "manifest": {
+            "type": "string",
+            "maxLength": 240,
+            "pattern": "^(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*(?:^|/)\\.git(?:/|$))(?:[A-Za-z0-9_.-]+/)*Cargo\\.toml$"
+          },
+          "kind": {
+            "enum": [
+              "application",
+              "tool",
+              "library",
+              "mixed"
+            ]
+          },
+          "lockfile": {
+            "type": "string",
+            "maxLength": 240,
+            "pattern": "^(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*(?:^|/)\\.git(?:/|$))(?:[A-Za-z0-9_.-]+/)*Cargo\\.lock$"
+          },
+          "lock_policy": {
+            "enum": [
+              "tracked",
+              "untracked-library-exception"
+            ]
+          },
+          "exception": {
+            "oneOf": [
+              {
+                "const": null
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "reason",
+                  "owner",
+                  "reviewed_at",
+                  "evidence"
+                ],
+                "properties": {
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 512,
+                    "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+                  },
+                  "owner": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 512,
+                    "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+                  },
+                  "reviewed_at": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://",
+                    "maxLength": 2048
+                  }
+                }
+              }
+            ]
+          },
+          "toolchain": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "requirement",
+              "reason"
+            ],
+            "properties": {
+              "path": {
+                "oneOf": [
+                  {
+                    "const": null
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 240,
+                    "pattern": "^(?:[A-Za-z0-9_.-]+/)*rust-toolchain(?:\\.toml)?$",
+                    "allOf": [
+                      {
+                        "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*(?:^|/)\\.git(?:/|$))[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*$"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "requirement": {
+                "enum": [
+                  "required",
+                  "optional"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512,
+                "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "requirement": {
+                      "const": "required"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "lock_policy": {
+                  "const": "untracked-library-exception"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "kind": {
+                  "const": "library"
+                },
+                "exception": {
+                  "type": "object"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "exception": {
+                  "const": null
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "applicability": {
+            "properties": {
+              "state": {
+                "const": "applicable"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "workspaces": {
+            "minItems": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "workspaces": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ]
+}
