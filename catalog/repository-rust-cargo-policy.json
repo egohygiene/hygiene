@@ -1,0 +1,47 @@
+{
+  "schema": "egohygiene.repository-rust-cargo-policy/v1",
+  "version": "1.0.0-alpha.1",
+  "status": "proposed",
+  "approval": null,
+  "enforcement": "observe",
+  "owner": "egohygiene/hygiene",
+  "updated": "2026-12-13",
+  "declaration_contract": "egohygiene.repository-rust-cargo/v1",
+  "existing_profile": "language-rust",
+  "canonical_document": "docs/ecosystem/RUST_CARGO.md",
+  "applicability": {
+    "trigger": "owned Cargo package/workspace or explicit language-rust selection",
+    "not_applicable": "no owned Rust build; fixture/vendor/generated-only inputs do not select a project",
+    "unreviewed": "unknown",
+    "inaccessible_or_unsupported": "blocked"
+  },
+  "rules": {
+    "manifest": "project-owned root or explicit nested workspace Cargo.toml plus selected member manifests",
+    "lock": "track one Cargo-generated lock beside each workspace root by default; locked CI; reviewed library-only exception",
+    "toolchain": "project-owned rust-toolchain.toml when a particular compiler/components/targets are required; preserve legacy file and expose overrides",
+    "version_authority": "project Cargo package/workspace inheritance; no inferred MSRV, edition, license or approval",
+    "security_floor": "preserve native containment, source provenance, scanners and reviewed exceptions; no automatic Cargo/config/build execution"
+  },
+  "approved_exceptions": [],
+  "owner_source_selections": [
+    {
+      "repository": "egohygiene/empathy",
+      "revision": "55a91cbfe6d7ad17a63e1b15ff627927ca2852e9",
+      "path": "foundation/catalog.json",
+      "sha256": "b9d7388be197f52757b5f6b82e0b1261c55ce9a194604d41a884f41266bc8f81"
+    },
+    {
+      "repository": "egohygiene/egolint",
+      "revision": "7b4bb57f42c27eefcb9842f46bcba025ecd38a49",
+      "path": "src/cargo_projects.rs",
+      "sha256": "b553341d8490d2a64e7e0f344627699253116fae88b8315f842828e01da54a64"
+    },
+    {
+      "repository": "egohygiene/realm",
+      "revision": "4da9c139beb74dfadad8c19a2a36f16415711690",
+      "path": "catalog/capabilities.json",
+      "sha256": "48ad216d72e88a745432fe0a2991f2a149468baf3eeacb8ce60123837f0f44f3"
+    }
+  ],
+  "activation_gate": "Separate human disposition, compatible native owner implementation and explicit reviewed consumer pin; no fleet enforcement from merge."
+}

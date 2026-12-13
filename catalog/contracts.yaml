@@ -3,7 +3,7 @@
   "status": "proposed",
   "organization": "egohygiene",
   "canonical_repository": "egohygiene/hygiene",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "contracts": [
     {
       "id": "egohygiene.architecture-decision/v1",
@@ -322,6 +322,22 @@
       "title": "Consumer-local overview referencing native owner state",
       "owner": "egohygiene/hygiene",
       "source": "schemas/organization-resolved-state.v1alpha1.schema.json",
+      "status": "proposed",
+      "visibility": "public"
+    },
+    {
+      "id": "egohygiene.repository-rust-cargo/v1",
+      "title": "Repository Rust Cargo applicability and intent",
+      "owner": "egohygiene/hygiene",
+      "source": "schemas/repository-rust-cargo.v1.schema.json",
+      "status": "proposed",
+      "visibility": "public"
+    },
+    {
+      "id": "egohygiene.repository-rust-cargo-policy/v1",
+      "title": "Repository Rust Cargo applicability policy",
+      "owner": "egohygiene/hygiene",
+      "source": "schemas/repository-rust-cargo-policy.v1.schema.json",
       "status": "proposed",
       "visibility": "public"
     }

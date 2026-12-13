@@ -1,0 +1,19 @@
+{
+  "schema": "egohygiene.repository-rust-cargo/v1",
+  "version": "1.0.0-alpha.1",
+  "subject": {
+    "repository": "example/synthetic-docs",
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "policy_selection": {
+    "version": "1.0.0-alpha.1",
+    "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "path": "catalog/repository-rust-cargo-policy.json",
+    "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  },
+  "applicability": {
+    "state": "not-applicable",
+    "reason": "Synthetic documentation repository owns no Cargo build; fixture manifests are excluded."
+  },
+  "workspaces": []
+}

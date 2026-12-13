@@ -54,6 +54,7 @@ owned downstream and are not implemented by this directory.
 | [ADR-0023](ADR-0023-organization-roadmap-composition.md) | Compose organization strategy by stable repository roadmap references | Proposed | 2026-11-14 |
 | [ADR-0024](ADR-0024-people-first-editorial-evidence.md) | Separate content metadata evidence from editorial judgment | Proposed | 2026-11-15 |
 | [ADR-0025](ADR-0025-portable-consumer-foundation.md) | Separate portable consumer intent from distribution locks and native state | Proposed | 2026-12-06 |
+| [ADR-0026](ADR-0026-rust-cargo-applicability.md) | Compose Rust Cargo applicability with project and native owner authority | Proposed | 2026-12-13 |
 
 ADR-0001's historical Accepted label describes the five-plane decision. Its
 original body and four-digit identity preserve that record.
