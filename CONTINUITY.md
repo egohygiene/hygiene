@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:23:35Z'
+  updated_at: '2026-12-13T00:25:56Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -21,6 +21,8 @@ scope:
   - Exact Empathy/EgoLint/Realm source selections and one actual EgoLint workspace offline locked-resolution/toolchain
     proof.
   - Strict Aether continuity schema verification and local-only review handoff.
+  - Preserved merged PR135 Relay936 source upgrade and its original bounded qualification; no new hosted artifact
+    or publication inference.
   excludes:
   - No Cargo parser/resolver/lint implementation or scanner replacement; existing native owners retain semantics.
   - No manifest, dependency, license, MSRV, workspace-layout or toolchain rewrite in consuming repositories.
@@ -41,6 +43,9 @@ scope:
   - docs/decisions/ADR-0026-rust-cargo-applicability.md
   - docs/evidence/2026-12-13-rust-cargo.json
   - docs/ecosystem/ARCHITECTURE.md
+  - .github/workflows/intelligence-cohort.yml
+  - docs/intelligence/native-adoption.md
+  - docs/intelligence/native-upgrade-2026-12-13.json
 work:
   objective: Deliver a reviewable Cargo applicability/intent proposal grounded in existing native owner source
     and actual locked resolution.
@@ -65,9 +70,9 @@ work:
     depends_on: []
 state:
   base:
-    revision: cfbaac470019bc17c3fd8ecefef65e30bccdeb69
+    revision: aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:23:50Z'
+    verified_at: '2026-12-13T00:25:56Z'
   candidate:
     branch: codex/hygiene-cargo-133-20261213
     revision: 2f4901ac9e083e4c18961b45f15b787f1c9df2e9
@@ -75,14 +80,14 @@ state:
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T00:23:50Z'
-    default_branch_revision: cfbaac470019bc17c3fd8ecefef65e30bccdeb69
+    observed_at: '2026-12-13T00:25:56Z'
+    default_branch_revision: aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad
     issue_state: open
     pull_request_state: not-applicable
-    notes: Main was observed at the recorded immutable base; issue133 was re-read open before this checkpoint.
-      This local candidate has no provider PR. Candidate revision binds the prior functional commit, not this
-      containing evidence/continuity successor. Prior PR132 source is included in actual main; its historical
-      capture clocks and publication gates remain unchanged.
+    notes: Actual origin/main aec67dc fetched locally after merged PR135; the provider main was independently
+      re-read before integration. Issue133 remains open at the earlier direct observation. This local candidate
+      has no provider PR. Candidate revision records the prior Cargo functional commit2f4901a; the branch integrates
+      the newer main without relabeling native source receipts. Root owns provider actions.
   parallel_changes:
   - provider: github
     id: egohygiene/hygiene#47
@@ -111,12 +116,20 @@ review:
     observed_at: '2026-12-13T00:23:35Z'
     notes: Exact materialized fixture hashes retained;Cargo 101 needs-lock-update with source unchanged. No
       unlocked retry; not a new EgoLint native policy report.
+  - command: Inherited main PR135 native source qualification; not rerun or retimed for this Cargo candidate
+    outcome: limited
+    observed_at: '2026-12-13T00:15:57Z'
+    notes: Original functional c8dcb3121ab02586ee2414720dec510a9aee851c and Relay936 receipt remain canonical:8stages,18routes,33files,18returns.
+      Partial source profile and original clocks preserved; no current merged-source hosted proof.
   environment_limitations:
   - EgoLint already owns bounded Cargo selection; native declaration/lock/toolchain diagnostics for this proposed
     policy remain owner work.
   - No Realm image/project-toolchain host qualification, hosted CI, new-policy native report, consumer adoption,
     approved exception or human policy ratification.
   - Existing ADR-0001 source-admission/publication and Identity/cohort gates remain separate and unresolved.
+  - Merged PR135 selects Relay936 and enables native Dependencies; original December10 and December13 receipts
+    retain their own subjects. Actual merged-source run/attempt/artifacts, approved identity and source/hosting/recovery/live
+    proof remain root-owned acceptance.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -150,11 +163,11 @@ Prepare the bounded observe-only Cargo proposal with truthful non-Rust applicabi
 
 ## State snapshot
 
-Actual main cfbaac4 and open issue133 were observed for this candidate. Functional 2f4901a is local-only; no provider PR exists. This evidence/continuity successor binds that earlier source commit without a containing self reference. Prior native Intelligence source is already present in main; its original clocks remain historical.
+Actual main aec67dc includes merged PR135 and is integrated locally with Cargo functional 2f4901a. Issue133 was observed open; no provider PR exists for this Cargo candidate. Candidate metadata binds the prior Cargo functional commit, while base identifies the newer integrated target. No native receipt is retimed or relabeled to this merge.
 
 ## Completed and material changes
 
-Added Cargo policy/declaration schemas, source-bound Empathy/EgoLint/Realm selections, proposed ADR-0026 and canonical indexes. Synthetic fixtures express expected diagnostics without claiming current native output. No consuming Cargo files, native parsers, workflows or publishers changed.
+Added Cargo policy/declaration schemas, source-bound Empathy/EgoLint/Realm selections, proposed ADR-0026 and canonical indexes. Synthetic fixtures express expected diagnostics without claiming current native output. Cargo changes add no consuming Cargo file, native parser, workflow or publisher edits. Merged PR135 independently selects Relay936, restores native Dependencies and reconciles publisher owner pins; its existing receipt and source guide remain canonical.
 
 ## Validation and review evidence
 
@@ -170,7 +183,7 @@ Root reviews this proposed contract and routes the exact remaining checks throug
 
 ## Parallel changes and reconciliation
 
-Parallel Hygiene Intelligence source/workflow and cohort acceptance remain independent. Reconcile this one root handoff semantically with that lane before integration; never overwrite its original source receipts or publication limits.
+Merged PR135 source/workflow changes are retained byte-for-byte from actual main. Its original source proof remains bounded and partial; root must still qualify the merged-source run/attempt/artifact/lifetime. Hygiene47 ADR-0001 source admission, approved Identity, publication/recovery/live, Pace31 and Relay153 acceptance stay separate. Ongoing graph/fleet work retains its owners.
 
 ## Privacy and redaction
 

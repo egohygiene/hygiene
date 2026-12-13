@@ -1,7 +1,7 @@
 {
   "repository": "egohygiene/hygiene",
   "origin": "https://hygiene.egohygiene.io",
-  "relay_revision": "05bf31cc932213143fbaa8ba000c78832e8c479d",
+  "relay_revision": "936927924b2288b39e9fca9a6c9e9068775e02bb",
   "required_routes": ["/", "/intelligence/", "/intelligence/decisions/", "/decisions/", "/adr/"],
   "aliases": [
     {"route": "/decisions/", "target": "/intelligence/decisions/"},
