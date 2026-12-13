@@ -52,7 +52,7 @@ jobs:
 
   validation:
     name: Read-only native source evidence
-    uses: egohygiene/relay/.github/workflows/repository-architecture-validation.yml@05bf31cc932213143fbaa8ba000c78832e8c479d
+    uses: egohygiene/relay/.github/workflows/repository-architecture-validation.yml@936927924b2288b39e9fca9a6c9e9068775e02bb
     with:
       check-id: hygiene-decisions
       mode: advisory
@@ -115,7 +115,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: github.repository == 'egohygiene/hygiene' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@05bf31cc932213143fbaa8ba000c78832e8c479d
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@936927924b2288b39e9fca9a6c9e9068775e02bb
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -140,12 +140,12 @@ jobs:
       - name: Compose the repository-owned landing and aliases
         run: python3 -I tools/publication.py shell
       - name: Capture the consumer route baseline
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@05bf31cc932213143fbaa8ba000c78832e8c479d
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@936927924b2288b39e9fca9a6c9e9068775e02bb
         with:
           operation: capture-baseline
           evidence-directory: .cache/publication/composition
       - name: Collect and build through the shared strict pipeline
-        uses: egohygiene/relay/actions/repository-intelligence@05bf31cc932213143fbaa8ba000c78832e8c479d
+        uses: egohygiene/relay/actions/repository-intelligence@936927924b2288b39e9fca9a6c9e9068775e02bb
         with:
           collect-adrs: "true"
           collect-roadmap: "true"
@@ -165,7 +165,7 @@ jobs:
       - name: Seal the transport handoff
         run: python3 -I tools/publication.py seal
       - name: Verify preserved routes, aliases, source and complete bundle
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@05bf31cc932213143fbaa8ba000c78832e8c479d
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@936927924b2288b39e9fca9a6c9e9068775e02bb
         with:
           operation: verify-composition
           evidence-directory: .cache/publication/composition
@@ -215,7 +215,7 @@ jobs:
       - name: Recheck downloaded bytes
         run: python3 -I tools/publication.py check
       - name: Reverify the shared composition at the deployment boundary
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@05bf31cc932213143fbaa8ba000c78832e8c479d
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@936927924b2288b39e9fca9a6c9e9068775e02bb
         with:
           operation: verify-composition
           evidence-directory: .cache/publication/composition
