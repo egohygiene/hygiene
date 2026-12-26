@@ -55,6 +55,7 @@ owned downstream and are not implemented by this directory.
 | [ADR-0024](ADR-0024-people-first-editorial-evidence.md) | Separate content metadata evidence from editorial judgment | Proposed | 2026-11-15 |
 | [ADR-0025](ADR-0025-portable-consumer-foundation.md) | Separate portable consumer intent from distribution locks and native state | Proposed | 2026-12-06 |
 | [ADR-0026](ADR-0026-rust-cargo-applicability.md) | Compose Rust Cargo applicability with project and native owner authority | Proposed | 2026-12-13 |
+| [ADR-0027](ADR-0027-progress.md) | Separate durable repository achievements from live progress | Proposed | 2026-12-26 |
 
 ADR-0001's historical Accepted label describes the five-plane decision. Its
 original body and four-digit identity preserve that record.
