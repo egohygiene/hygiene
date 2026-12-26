@@ -318,3 +318,10 @@ This proposal does not implement or deploy a site, create redirects, generate
 Repository Intelligence, resolve the Identity route conflict, define System
 Status semantics, copy a renderer, certify conformance, or adopt declarations
 in another repository. Those remain separately reviewed downstream changes.
+
+## Proposed Progress extension
+
+[Progress](PROGRESS.md) registers the optional repository
+`/intelligence/progress/` route and organization `/progress/` binding as an
+explicit alpha.2 candidate overlay. Adding an ID breaks complete declarations.
+The 36-surface alpha.1 registry above and its readers remain unchanged.
