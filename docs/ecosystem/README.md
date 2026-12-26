@@ -81,3 +81,9 @@ proposed amendments listed in the [authority map](ARCHITECTURE.md#authority-and-
 ## Proposed editorial content policy
 
 [People-first content](HELPFUL_CONTENT.md) separates source-bound metadata and freshness from independently verified human editorial judgment. No score, search ranking, template or passing CI supplies review, legal compliance or policy activation.
+
+## Research awaiting owner review
+
+- [Public crawling and source rights](CRAWLER_RIGHTS_REVIEW.md)
+- [Optional cross-repository requests for comment](RFC_REVIEW.md)
+- [Open Factory Spec compatibility](OPEN_FACTORY_REVIEW.md)
